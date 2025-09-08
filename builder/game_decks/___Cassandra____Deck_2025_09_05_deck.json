@@ -1,0 +1,48 @@
+{
+  "name": ":: Cassandra ::_Deck_2025-09-05",
+  "character": [
+    {
+      "id": "1810",
+      "name": ":: Cassandra ::",
+      "type": "Character",
+      "text": "E: Reveal the top card of your deck. Your attack gets +X speed. X equals the revealed card's block modifier. | R: After your opponent attempts to block your attack, reveal the top card of your deck. If the revealed card's control is higher than the block modifier of the block, draw it.",
+      "image_url": "final_images/highercalibur/highercalibur_19.jpg",
+      "set_name": "SoulCalibur 3: Higher Calibur",
+      "card_number": "19",
+      "symbols": "all, good, life",
+      "vitality": 26,
+      "hand_size": 6,
+      "damage": null,
+      "speed": null,
+      "attack_zone": "",
+      "block_modifier": null,
+      "block_zone": "",
+      "difficulty": 6,
+      "control": 6
+    }
+  ],
+  "foundations": [],
+  "attacks": [
+    {
+      "id": "10255",
+      "name": "\"I am a Hero, too!\"",
+      "type": "Attack",
+      "text": "This card cannot be sealed or leave your card pool due to rival effects. | 1-A Enhance: If you have 25 or more Applause counters, you win the game. This ability cannot be canceled. | Enhance: Choose 1 counter on your character and add 1 of it to your character.",
+      "image_url": "final_images/mha06/mha06_111.jpg",
+      "set_name": "Jet Burn",
+      "card_number": "111",
+      "symbols": "good, life, water",
+      "vitality": null,
+      "hand_size": null,
+      "damage": null,
+      "speed": null,
+      "attack_zone": "",
+      "block_modifier": null,
+      "block_zone": "",
+      "difficulty": 5,
+      "control": 3
+    }
+  ],
+  "actions": [],
+  "assets": []
+}

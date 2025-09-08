@@ -1,0 +1,708 @@
+{
+  "mhaSetsInDatabase": [
+    {
+      "set_name": "Capcom League Kit",
+      "card_count": 236,
+      "min_number": "1",
+      "max_number": "99"
+    },
+    {
+      "set_name": "Challenger: My Hero Academia Dark Hero Arc",
+      "card_count": 20,
+      "min_number": "1",
+      "max_number": "9"
+    },
+    {
+      "set_name": "Challenger: My Hero Academia Dark Hero Arc Alts",
+      "card_count": 20,
+      "min_number": "1",
+      "max_number": "9"
+    },
+    {
+      "set_name": "Crimson Rampage",
+      "card_count": 156,
+      "min_number": "1",
+      "max_number": "99"
+    },
+    {
+      "set_name": "Critical Role: Heroes of Exandria",
+      "card_count": 213,
+      "min_number": "1",
+      "max_number": "99"
+    },
+    {
+      "set_name": "Critical Role: Heroes of Exandria Alts",
+      "card_count": 47,
+      "min_number": "",
+      "max_number": "99"
+    },
+    {
+      "set_name": "Critical Role: Heroes of Exandria Chromes",
+      "card_count": 8,
+      "min_number": "1",
+      "max_number": "8"
+    },
+    {
+      "set_name": "Heroes Clash",
+      "card_count": 183,
+      "min_number": "1",
+      "max_number": "99"
+    },
+    {
+      "set_name": "Heroes Clash Chromes",
+      "card_count": 5,
+      "min_number": "301",
+      "max_number": "305"
+    },
+    {
+      "set_name": "Jet Burn",
+      "card_count": 207,
+      "min_number": "1",
+      "max_number": "99"
+    },
+    {
+      "set_name": "Jet Burn Alts",
+      "card_count": 17,
+      "min_number": "1",
+      "max_number": "9"
+    },
+    {
+      "set_name": "Jet Burn Chromes",
+      "card_count": 5,
+      "min_number": "301",
+      "max_number": "305"
+    },
+    {
+      "set_name": "League of Villains",
+      "card_count": 190,
+      "min_number": "1",
+      "max_number": "99"
+    },
+    {
+      "set_name": "My Hero Academia",
+      "card_count": 219,
+      "min_number": "1",
+      "max_number": "99"
+    },
+    {
+      "set_name": "My Hero Academia Demo",
+      "card_count": 18,
+      "min_number": "1",
+      "max_number": "9"
+    },
+    {
+      "set_name": "Undaunted Raid",
+      "card_count": 182,
+      "min_number": "1",
+      "max_number": "99"
+    },
+    {
+      "set_name": "Undaunted Raid Chromes",
+      "card_count": 5,
+      "min_number": "301",
+      "max_number": "305"
+    }
+  ],
+  "mhaImageFolders": [
+    {
+      "folderName": "mha01",
+      "imageCount": 230
+    },
+    {
+      "folderName": "mha02",
+      "imageCount": 230
+    },
+    {
+      "folderName": "mha03",
+      "imageCount": 230
+    },
+    {
+      "folderName": "mha04",
+      "imageCount": 242
+    },
+    {
+      "folderName": "mha05",
+      "imageCount": 216
+    },
+    {
+      "folderName": "mha06",
+      "imageCount": 211
+    },
+    {
+      "folderName": "mha07",
+      "imageCount": 197
+    },
+    {
+      "folderName": "mha08",
+      "imageCount": 20
+    },
+    {
+      "folderName": "mhademo",
+      "imageCount": 200
+    }
+  ],
+  "allSetsInDatabase": [
+    {
+      "set_name": "4 Points Promos",
+      "card_count": 119
+    },
+    {
+      "set_name": "5 Points Promos",
+      "card_count": 67
+    },
+    {
+      "set_name": "6 Points Promos",
+      "card_count": 72
+    },
+    {
+      "set_name": "Attack on Titan: Apocalypse",
+      "card_count": 189
+    },
+    {
+      "set_name": "Attack on Titan: Apocalypse Alts",
+      "card_count": 36
+    },
+    {
+      "set_name": "Attack on Titan: Apocalypse Chromes",
+      "card_count": 6
+    },
+    {
+      "set_name": "Attack on Titan: Battle for Humanity",
+      "card_count": 316
+    },
+    {
+      "set_name": "Attack on Titan: Battle for Humanity Alts",
+      "card_count": 45
+    },
+    {
+      "set_name": "Attack on Titan: Battle for Humanity Chromes",
+      "card_count": 6
+    },
+    {
+      "set_name": "Attack on Titan: Origins of Power",
+      "card_count": 186
+    },
+    {
+      "set_name": "Attack on Titan: Origins of power Alts",
+      "card_count": 37
+    },
+    {
+      "set_name": "Attack on Titan: Origins of power Chromes",
+      "card_count": 6
+    },
+    {
+      "set_name": "Capcom League Kit",
+      "card_count": 236
+    },
+    {
+      "set_name": "Challenger: Cowboy Bebop",
+      "card_count": 21
+    },
+    {
+      "set_name": "Challenger: Cowboy Bebop Alts",
+      "card_count": 21
+    },
+    {
+      "set_name": "Challenger: Critical Role Mighty Nein",
+      "card_count": 21
+    },
+    {
+      "set_name": "Challenger: Critical Role Mighty Nein Alts",
+      "card_count": 8
+    },
+    {
+      "set_name": "Challenger: Critical Role Vox Machina",
+      "card_count": 21
+    },
+    {
+      "set_name": "Challenger: Critical Role Vox Machina Alts",
+      "card_count": 7
+    },
+    {
+      "set_name": "Challenger: Godzilla and Mothra",
+      "card_count": 22
+    },
+    {
+      "set_name": "Challenger: Godzilla and Mothra Alts",
+      "card_count": 9
+    },
+    {
+      "set_name": "Challenger: King Ghidorah and Rodan",
+      "card_count": 22
+    },
+    {
+      "set_name": "Challenger: King Ghidorah and Rodan Alts",
+      "card_count": 9
+    },
+    {
+      "set_name": "Challenger: My Hero Academia Dark Hero Arc",
+      "card_count": 20
+    },
+    {
+      "set_name": "Challenger: My Hero Academia Dark Hero Arc Alts",
+      "card_count": 20
+    },
+    {
+      "set_name": "Challenger: Solo Leveling",
+      "card_count": 20
+    },
+    {
+      "set_name": "Challenger: Solo Leveling Alts",
+      "card_count": 20
+    },
+    {
+      "set_name": "Challenger: Star Trek Lower Decks",
+      "card_count": 85
+    },
+    {
+      "set_name": "Challenger: Star Trek Lower Decks Alts",
+      "card_count": 32
+    },
+    {
+      "set_name": "Challenger: Street Fighter 6",
+      "card_count": 42
+    },
+    {
+      "set_name": "Challenger: Trigun Stampede",
+      "card_count": 21
+    },
+    {
+      "set_name": "Challenger: Trigun Stampede Alts",
+      "card_count": 21
+    },
+    {
+      "set_name": "Champion Promos 1",
+      "card_count": 23
+    },
+    {
+      "set_name": "Champion Promos 2",
+      "card_count": 5
+    },
+    {
+      "set_name": "Champion Promos 3",
+      "card_count": 10
+    },
+    {
+      "set_name": "Champion Promos 4",
+      "card_count": 16
+    },
+    {
+      "set_name": "Champion Promos 5",
+      "card_count": 12
+    },
+    {
+      "set_name": "Cowboy Bebop",
+      "card_count": 147
+    },
+    {
+      "set_name": "Crimson Rampage",
+      "card_count": 156
+    },
+    {
+      "set_name": "Critical Role: Heroes of Exandria",
+      "card_count": 213
+    },
+    {
+      "set_name": "Critical Role: Heroes of Exandria Alts",
+      "card_count": 47
+    },
+    {
+      "set_name": "Critical Role: Heroes of Exandria Chromes",
+      "card_count": 8
+    },
+    {
+      "set_name": "DLC 2020",
+      "card_count": 74
+    },
+    {
+      "set_name": "Darkstalkers",
+      "card_count": 77
+    },
+    {
+      "set_name": "Darkstalkers (2007)",
+      "card_count": 126
+    },
+    {
+      "set_name": "Darkstalkers: Realm of Midnight",
+      "card_count": 99
+    },
+    {
+      "set_name": "Darkstalkers: Warriors of the night",
+      "card_count": 147
+    },
+    {
+      "set_name": "Dim Mak Promos",
+      "card_count": 3
+    },
+    {
+      "set_name": "Extra Credit Series 4",
+      "card_count": 7
+    },
+    {
+      "set_name": "Gencon 2019 Promos",
+      "card_count": 3
+    },
+    {
+      "set_name": "Gencon 2022 Promos",
+      "card_count": 5
+    },
+    {
+      "set_name": "Gencon 2023 Promos",
+      "card_count": 6
+    },
+    {
+      "set_name": "Girl Power",
+      "card_count": 186
+    },
+    {
+      "set_name": "Girl Power Alts",
+      "card_count": 59
+    },
+    {
+      "set_name": "Girl Power Chromes",
+      "card_count": 5
+    },
+    {
+      "set_name": "Grimm in Wonderland Promos",
+      "card_count": 4
+    },
+    {
+      "set_name": "HLC 2023 Promos",
+      "card_count": 6
+    },
+    {
+      "set_name": "Heroes Clash",
+      "card_count": 183
+    },
+    {
+      "set_name": "Heroes Clash Chromes",
+      "card_count": 5
+    },
+    {
+      "set_name": "Jet Burn",
+      "card_count": 207
+    },
+    {
+      "set_name": "Jet Burn Alts",
+      "card_count": 17
+    },
+    {
+      "set_name": "Jet Burn Chromes",
+      "card_count": 5
+    },
+    {
+      "set_name": "League of Villains",
+      "card_count": 190
+    },
+    {
+      "set_name": "Legacy promos",
+      "card_count": 168
+    },
+    {
+      "set_name": "Mega Man",
+      "card_count": 76
+    },
+    {
+      "set_name": "Mega Man: Battle for Power",
+      "card_count": 109
+    },
+    {
+      "set_name": "Mega Man: Rise of the Masters",
+      "card_count": 150
+    },
+    {
+      "set_name": "Mortal Kombat",
+      "card_count": 192
+    },
+    {
+      "set_name": "My Hero Academia",
+      "card_count": 219
+    },
+    {
+      "set_name": "My Hero Academia Demo",
+      "card_count": 18
+    },
+    {
+      "set_name": "PHN 2023 Champion Promos",
+      "card_count": 1
+    },
+    {
+      "set_name": "PHN 2023 Contender Promos",
+      "card_count": 1
+    },
+    {
+      "set_name": "PHN 2023 Promos",
+      "card_count": 15
+    },
+    {
+      "set_name": "PTC Promos",
+      "card_count": 7
+    },
+    {
+      "set_name": "Penny Arcade",
+      "card_count": 45
+    },
+    {
+      "set_name": "Platinum",
+      "card_count": 247
+    },
+    {
+      "set_name": "Promo 2020",
+      "card_count": 31
+    },
+    {
+      "set_name": "Promo 2022",
+      "card_count": 1
+    },
+    {
+      "set_name": "Promo 2023",
+      "card_count": 4
+    },
+    {
+      "set_name": "Promo 2024",
+      "card_count": 42
+    },
+    {
+      "set_name": "Promo 2025",
+      "card_count": 8
+    },
+    {
+      "set_name": "RLE 2022 Promos",
+      "card_count": 7
+    },
+    {
+      "set_name": "RLE 2023 Champion Promos",
+      "card_count": 2
+    },
+    {
+      "set_name": "RLE 2023 Contender Promos",
+      "card_count": 2
+    },
+    {
+      "set_name": "RLE 2023 Promos",
+      "card_count": 15
+    },
+    {
+      "set_name": "RLE 2024 Promos",
+      "card_count": 12
+    },
+    {
+      "set_name": "Red Horizon",
+      "card_count": 101
+    },
+    {
+      "set_name": "Red Horizon Intro Deck",
+      "card_count": 28
+    },
+    {
+      "set_name": "Red Horizon: Blood Omen",
+      "card_count": 164
+    },
+    {
+      "set_name": "Red Horizon: Tides of Vengeance",
+      "card_count": 178
+    },
+    {
+      "set_name": "SNK",
+      "card_count": 144
+    },
+    {
+      "set_name": "SNK: Flames of Fame",
+      "card_count": 99
+    },
+    {
+      "set_name": "SNK: Fortune and Glory",
+      "card_count": 99
+    },
+    {
+      "set_name": "SNK: The Cutting Edge",
+      "card_count": 144
+    },
+    {
+      "set_name": "SNK: The King of Fighers 2006",
+      "card_count": 99
+    },
+    {
+      "set_name": "Seventh Cross",
+      "card_count": 89
+    },
+    {
+      "set_name": "ShadoWar",
+      "card_count": 144
+    },
+    {
+      "set_name": "SoulCalibur 3",
+      "card_count": 143
+    },
+    {
+      "set_name": "SoulCalibur 3: A Tale of Swords & Souls",
+      "card_count": 126
+    },
+    {
+      "set_name": "SoulCalibur 3: Blades of Fury",
+      "card_count": 90
+    },
+    {
+      "set_name": "SoulCalibur 3: Flash of the Blades",
+      "card_count": 99
+    },
+    {
+      "set_name": "SoulCalibur 3: Higher Calibur",
+      "card_count": 99
+    },
+    {
+      "set_name": "SoulCalibur 3: Siegfried vs Sophitia",
+      "card_count": 44
+    },
+    {
+      "set_name": "SoulCalibur 3: Soul Arena",
+      "card_count": 144
+    },
+    {
+      "set_name": "SoulCalibur 4: Quest of Souls",
+      "card_count": 99
+    },
+    {
+      "set_name": "SoulCalibur 4: Tower of Souls",
+      "card_count": 144
+    },
+    {
+      "set_name": "SoulCalibur 6",
+      "card_count": 110
+    },
+    {
+      "set_name": "SoulCalibur 6: Libra of Souls",
+      "card_count": 110
+    },
+    {
+      "set_name": "Street Fighter",
+      "card_count": 190
+    },
+    {
+      "set_name": "Street Fighter (2006)",
+      "card_count": 143
+    },
+    {
+      "set_name": "Street Fighter Vs. Darkstalkers",
+      "card_count": 84
+    },
+    {
+      "set_name": "Street Fighter vs. Darkstalkers Promo",
+      "card_count": 2
+    },
+    {
+      "set_name": "Street Fighter: Deadly Ground",
+      "card_count": 99
+    },
+    {
+      "set_name": "Street Fighter: Domination",
+      "card_count": 144
+    },
+    {
+      "set_name": "Street Fighter: Extreme Rivals",
+      "card_count": 90
+    },
+    {
+      "set_name": "Street Fighter: Fight For The Future",
+      "card_count": 99
+    },
+    {
+      "set_name": "Street Fighter: Ryu vs Akuma",
+      "card_count": 44
+    },
+    {
+      "set_name": "Street Fighter: The Dark Path",
+      "card_count": 144
+    },
+    {
+      "set_name": "Street Fighter: The Next Level",
+      "card_count": 90
+    },
+    {
+      "set_name": "Street Fighter: Warrior's Dream",
+      "card_count": 99
+    },
+    {
+      "set_name": "Street Fighter: World Warriors",
+      "card_count": 126
+    },
+    {
+      "set_name": "Teenage Mutant Ninja Turtles",
+      "card_count": 192
+    },
+    {
+      "set_name": "Tekken 6",
+      "card_count": 99
+    },
+    {
+      "set_name": "Tekken 8 Clash",
+      "card_count": 42
+    },
+    {
+      "set_name": "The King of Fighters 13",
+      "card_count": 110
+    },
+    {
+      "set_name": "The King of Fighters 13: NeoMax",
+      "card_count": 110
+    },
+    {
+      "set_name": "The King of Fighters 13: Ruler of Time",
+      "card_count": 112
+    },
+    {
+      "set_name": "Tri-Swords Promos",
+      "card_count": 59
+    },
+    {
+      "set_name": "Undaunted Raid",
+      "card_count": 182
+    },
+    {
+      "set_name": "Undaunted Raid Chromes",
+      "card_count": 5
+    },
+    {
+      "set_name": "Unmarked Promos",
+      "card_count": 1
+    },
+    {
+      "set_name": "Warhammer Online: Age of Reckoning",
+      "card_count": 16
+    },
+    {
+      "set_name": "World of Indines",
+      "card_count": 99
+    },
+    {
+      "set_name": "Yu Yu Hakusho",
+      "card_count": 81
+    },
+    {
+      "set_name": "Yu Yu Hakusho: Dark Tournament",
+      "card_count": 195
+    },
+    {
+      "set_name": "Yu Yu Hakusho: Dark Tournament Alts",
+      "card_count": 6
+    },
+    {
+      "set_name": "Yu Yu Hakusho: Dark Tournament Chromes",
+      "card_count": 4
+    },
+    {
+      "set_name": "Yu Yu Hakusho: Dark Tournament Promos",
+      "card_count": 2
+    },
+    {
+      "set_name": "Yu Yu Hakusho: Dark Tournament Retro",
+      "card_count": 5
+    }
+  ],
+  "analysis": {
+    "mhaSetsInDatabase": 17,
+    "mhaImageFolders": 9,
+    "totalSetsInDatabase": 139
+  },
+  "analysisDate": "2025-09-01T04:25:09.207Z"
+}

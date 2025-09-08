@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live UVS Card Ability Tester</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #f5f5f5; margin: 0; }
+        .tester-container { max-width: 1400px; margin: 0 auto; }
+        .header { background: linear-gradient(135deg, #1976d2, #42a5f5); color: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+        .header h1 { margin: 0; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+        .main-grid { display: grid; grid-template-columns: 300px 1fr 300px; gap: 20px; }
+        
+        /* Game State Panel */
+        .game-state { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .phase-controls { margin: 15px 0; }
+        .phase-btn { display: block; width: 100%; padding: 12px; margin: 5px 0; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; transition: all 0.2s; }
+        .phase-start { background: #4caf50; color: white; }
+        .phase-combat { background: #ff9800; color: white; }
+        .phase-enhance { background: #e91e63; color: white; }
+        .phase-block { background: #9c27b0; color: white; }
+        .phase-end { background: #607d8b; color: white; }
+        .phase-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+        .current-phase { border: 3px solid #f44336; box-shadow: 0 0 15px rgba(244, 67, 54, 0.5); }
+        
+        /* Card Display */
+        .card-area { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); min-height: 600px; }
+        .hand { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; margin: 15px 0; }
+        .card { background: linear-gradient(145deg, #e3f2fd, #bbdefb); border: 2px solid #2196f3; border-radius: 8px; padding: 10px; cursor: pointer; transition: all 0.2s; position: relative; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.2); border-color: #1976d2; }
+        .card.playable { border-color: #4caf50; background: linear-gradient(145deg, #e8f5e8, #c8e6c9); }
+        .card.not-playable { border-color: #f44336; background: linear-gradient(145deg, #ffebee, #ffcdd2); opacity: 0.7; }
+        .card-name { font-weight: bold; font-size: 11px; margin-bottom: 5px; color: #1976d2; }
+        .card-type { font-size: 10px; color: #666; margin-bottom: 5px; }
+        .card-abilities { font-size: 9px; color: #333; line-height: 1.2; }
+        .card-image { width: 100px; height: 140px; background: #ddd; border-radius: 4px; margin-bottom: 5px; display: flex; align-items: center; justify-content: center; color: #666; font-size: 10px; text-align: center; }
+        
+        /* Controls */
+        .controls { display: flex; gap: 10px; margin: 15px 0; flex-wrap: wrap; }
+        .control-btn { padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; transition: all 0.2s; }
+        .draw-btn { background: #2196f3; color: white; }
+        .clear-btn { background: #f44336; color: white; }
+        .shuffle-btn { background: #ff9800; color: white; }
+        .control-btn:hover { transform: translateY(-2px); }
+        
+        /* Activity Log */
+        .activity-log { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .log { background: #263238; color: #00e676; padding: 15px; font-family: 'Courier New', monospace; max-height: 500px; overflow-y: auto; border-radius: 4px; font-size: 11px; line-height: 1.4; }
+        
+        /* Card Database Stats */
+        .db-stats { background: #f8f9fa; padding: 10px; border-radius: 4px; margin-bottom: 15px; font-size: 12px; }
+        .stat-item { margin: 3px 0; }
+        
+        /* Ability Execution Popup */
+        .ability-popup { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; padding: 20px; border-radius: 8px; box-shadow: 0 8px 32px rgba(0,0,0,0.3); z-index: 1000; max-width: 500px; border: 3px solid #2196f3; }
+        .ability-popup h3 { margin-top: 0; color: #1976d2; }
+        .ability-list { margin: 15px 0; }
+        .ability-item { background: #f5f5f5; padding: 10px; margin: 5px 0; border-radius: 4px; border-left: 4px solid #2196f3; }
+        .popup-buttons { text-align: right; margin-top: 20px; }
+        .popup-btn { padding: 8px 16px; margin: 0 5px; border: none; border-radius: 4px; cursor: pointer; }
+        .execute-btn { background: #4caf50; color: white; }
+        .cancel-btn { background: #f44336; color: white; }
+        
+        .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 999; }
+    </style>
+</head>
+<body>
+    <div class="tester-container">
+        <div class="header">
+            <h1>🎴 Live UVS Card Ability Tester</h1>
+            <p>Draw real cards from the database and test their abilities in different game phases!</p>
+        </div>
+        
+        <div class="main-grid">
+            <!-- Game State Panel -->
+            <div class="game-state">
+                <h3>🎮 Game State</h3>
+                <div class="db-stats" id="db-stats">
+                    <div class="stat-item">📊 Loading database...</div>
+                </div>
+                
+                <h4>Current Phase:</h4>
+                <div class="phase-controls">
+                    <button class="phase-btn phase-start current-phase" onclick="setPhase('start')">
+                        🌅 Start Phase
+                    </button>
+                    <button class="phase-btn phase-combat" onclick="setPhase('combat')">
+                        ⚔️ Combat Phase
+                    </button>
+                    <button class="phase-btn phase-enhance" onclick="setPhase('enhance')">
+                        ⚡ Enhance Step
+                    </button>
+                    <button class="phase-btn phase-block" onclick="setPhase('block')">
+                        🛡️ Block Step
+                    </button>
+                    <button class="phase-btn phase-end" onclick="setPhase('end')">
+                        🏁 End Phase
+                    </button>
+                </div>
+                
+                <h4>Player Info:</h4>
+                <div class="stat-item">👤 Active Player: 1</div>
+                <div class="stat-item">🎯 Turn: 1</div>
+                <div class="stat-item">❤️ Vitality: 20/20</div>
+                <div class="stat-item">🃏 Hand Size: <span id="hand-size">0</span></div>
+            </div>
+            
+            <!-- Card Display Area -->
+            <div class="card-area">
+                <h3>🃏 Your Hand</h3>
+                <div class="controls">
+                    <button class="control-btn draw-btn" onclick="drawRandomCard()">🎲 Draw Random Card</button>
+                    <button class="control-btn draw-btn" onclick="drawSpecificType()">🎯 Draw by Type</button>
+                    <button class="control-btn shuffle-btn" onclick="drawMultiple()">📚 Draw 5 Cards</button>
+                    <button class="control-btn clear-btn" onclick="clearHand()">🗑️ Clear Hand</button>
+                </div>
+                
+                <div id="hand" class="hand">
+                    <!-- Cards will be populated here -->
+                </div>
+                
+                <div id="play-instructions" style="text-align: center; color: #666; margin-top: 20px;">
+                    Click "Draw Random Card" to start testing!<br/>
+                    Cards will be color-coded: <span style="color: #4caf50;">🟢 Playable</span> | <span style="color: #f44336;">🔴 Not Playable</span>
+                </div>
+            </div>
+            
+            <!-- Activity Log -->
+            <div class="activity-log">
+                <h3>📊 Activity Log</h3>
+                <div id="log" class="log">
+                    🎴 Live Card Tester Ready!
+                    📋 Draw cards and click them to test abilities
+                    🕰️ Change phases to see timing restrictions
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Ability Execution Popup -->
+    <div id="overlay" class="overlay" style="display: none;" onclick="closeAbilityPopup()"></div>
+    <div id="ability-popup" class="ability-popup" style="display: none;">
+        <h3 id="popup-card-name">Card Abilities</h3>
+        <div id="popup-abilities" class="ability-list">
+            <!-- Abilities will be populated here -->
+        </div>
+        <div class="popup-buttons">
+            <button class="popup-btn execute-btn" onclick="executeCardAbilities()">⚡ Execute Abilities</button>
+            <button class="popup-btn cancel-btn" onclick="closeAbilityPopup()">❌ Cancel</button>
+        </div>
+    </div>
+
+    <!-- Load existing systems -->
+    <script src="/game_mode/generalized_card_ability_system.js"></script>
+    <script src="/game_mode/ability_timing_system.js"></script>
+    <script src="/game_mode/master_execution_engine.js"></script>
+    
+    <script>
+        // Global state
+        let cardDatabase = {};
+        let currentHand = [];
+        let currentPhase = 'start';
+        let currentCard = null;
+        let abilityTimingSystem = null;
+        let generalizedCardAbilitySystem = null;
+        let masterExecutionEngine = null;
+        let mockGameEngine = null;
+        
+        // Initialize the tester
+        async function initializeTester() {
+            log('🚀 Initializing Live Card Tester...');
+            await loadCardDatabase();
+            initializeAbilitySystem();
+            initializeMockGameEngine();
+            updateDisplay();
+        }
+        
+        // Load the complete card database
+        async function loadCardDatabase() {
+            try {
+                log('📊 Loading card database from server...');
+                const response = await fetch('/game_mode/complete_card_database.json');
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                }
+                
+                cardDatabase = await response.json();
+                const cardCount = Object.keys(cardDatabase).length;
+                log(`✅ Database loaded: ${cardCount.toLocaleString()} cards available`);
+                
+                // Update stats display
+                const statsDiv = document.getElementById('db-stats');
+                statsDiv.innerHTML = `
+                    <div class="stat-item">📊 Database: ${cardCount.toLocaleString()} cards</div>
+                    <div class="stat-item">🎴 Ready for testing!</div>
+                `;
+                
+            } catch (error) {
+                log(`❌ Failed to load database: ${error.message}`);
+                log('⚠️ Using mock data for testing...');
+                createMockDatabase();
+            }
+        }
+        
+        // Create mock database if real one fails to load
+        function createMockDatabase() {
+            cardDatabase = {
+                'mock_1': {
+                    name: 'Test Foundation',
+                    card_type: 'Foundation',
+                    abilities: ['Form: Draw 1 card'],
+                    difficulty: 2,
+                    control: 4
+                },
+                'mock_2': {
+                    name: 'Test Attack',
+                    card_type: 'Attack',
+                    abilities: ['Enhance: This attack gets +2 damage'],
+                    difficulty: 3,
+                    damage: 4,
+                    speed: 3
+                },
+                'mock_3': {
+                    name: 'Test Action',
+                    card_type: 'Action',
+                    abilities: ['Response: After you take damage, draw 1 card'],
+                    difficulty: 1
+                }
+            };
+            log('🧪 Mock database created with sample cards');
+        }
+        
+        // Initialize ability system
+        function initializeAbilitySystem() {
+            try {
+                // Initialize the real systems
+                generalizedCardAbilitySystem = new GeneralizedCardAbilitySystem();
+                abilityTimingSystem = new AbilityTimingSystem();
+                
+                log('✅ Real GeneralizedCardAbilitySystem loaded');
+                log('✅ Real AbilityTimingSystem loaded');
+                
+            } catch (error) {
+                log(`❌ Failed to load real systems: ${error.message}`);
+                log('⚠️ Using fallback mock system...');
+                initializeFallbackSystem();
+            }
+        }
+        
+        // Initialize mock game engine for testing
+        function initializeMockGameEngine() {
+            mockGameEngine = {
+                gameState: {
+                    phase: currentPhase,
+                    activePlayer: 0,
+                    currentAttack: null,
+                    attackStack: []
+                },
+                players: [
+                    {
+                        vitality: 20,
+                        hand: { cards: [] },
+                        deck: { cards: [] },
+                        discard: { cards: [] },
+                        foundations: { cards: [] },
+                        momentum: { cards: [] }
+                    },
+                    {
+                        vitality: 20,
+                        hand: { cards: [] },
+                        deck: { cards: [] },
+                        discard: { cards: [] },
+                        foundations: { cards: [] },
+                        momentum: { cards: [] }
+                    }
+                ],
+                endGame: function(winner) {
+                    log(`🏆 Game Over! Player ${winner + 1} wins!`);
+                },
+                endTurn: function() {
+                    log('🔄 Turn ended');
+                }
+            };
+            
+            // Initialize Master Execution Engine with mock game engine
+            try {
+                masterExecutionEngine = new MasterExecutionEngine(mockGameEngine);
+                log('✅ Master Execution Engine initialized');
+            } catch (error) {
+                log(`❌ Failed to initialize Master Execution Engine: ${error.message}`);
+            }
+        }
+        
+        // Fallback system if real systems fail to load
+        function initializeFallbackSystem() {
+            generalizedCardAbilitySystem = {
+                parseCardAbilities: function(cardData) {
+                    const abilities = [];
+                    if (cardData.abilities) {
+                        cardData.abilities.forEach((abilityText, index) => {
+                            abilities.push({
+                                type: this.guessAbilityType(abilityText),
+                                text: abilityText,
+                                effect: { type: 'unknown', text: abilityText }
+                            });
+                        });
+                    }
+                    return { abilities: abilities, keywords: cardData.keywords || [] };
+                },
+                
+                guessAbilityType: function(text) {
+                    const lowerText = text.toLowerCase();
+                    if (lowerText.includes('form')) return 'form';
+                    if (lowerText.includes('enhance')) return 'enhance';
+                    if (lowerText.includes('response')) return 'response';
+                    if (lowerText.includes('static')) return 'static';
+                    return 'unknown';
+                }
+            };
+        }
+        
+        // Draw a random card from the database
+        function drawRandomCard() {
+            const cardIds = Object.keys(cardDatabase);
+            if (cardIds.length === 0) {
+                log('❌ No cards available in database');
+                return;
+            }
+            
+            const randomId = cardIds[Math.floor(Math.random() * cardIds.length)];
+            const cardData = cardDatabase[randomId];
+            
+            const card = {
+                id: randomId,
+                ...cardData
+            };
+            
+            currentHand.push(card);
+            log(`🎲 Drew random card: ${card.name} (${card.card_type || card.type})`);
+            updateDisplay();
+        }
+        
+        // Draw multiple cards
+        function drawMultiple() {
+            for (let i = 0; i < 5; i++) {
+                drawRandomCard();
+            }
+        }
+        
+        // Draw specific card type
+        function drawSpecificType() {
+            const type = prompt('Enter card type (Attack, Foundation, Action, Asset, Character):');
+            if (!type) return;
+            
+            const matchingCards = Object.entries(cardDatabase).filter(([id, card]) => {
+                const cardType = (card.card_type || card.type || '').toLowerCase();
+                return cardType.includes(type.toLowerCase());
+            });
+            
+            if (matchingCards.length === 0) {
+                log(`❌ No cards found of type: ${type}`);
+                return;
+            }
+            
+            const [randomId, cardData] = matchingCards[Math.floor(Math.random() * matchingCards.length)];
+            const card = {
+                id: randomId,
+                ...cardData
+            };
+            
+            currentHand.push(card);
+            log(`🎯 Drew ${type} card: ${card.name}`);
+            updateDisplay();
+        }
+        
+        // Clear hand
+        function clearHand() {
+            currentHand = [];
+            log('🗑️ Hand cleared');
+            updateDisplay();
+        }
+        
+        // Set current phase
+        function setPhase(phase) {
+            currentPhase = phase;
+            log(`🎮 Phase changed to: ${phase.toUpperCase()}`);
+            
+            // Update phase button styling
+            document.querySelectorAll('.phase-btn').forEach(btn => {
+                btn.classList.remove('current-phase');
+            });
+            event.target.classList.add('current-phase');
+            
+            updateDisplay();
+        }
+        
+        // Check if card can be played in current phase
+        function canPlayCard(card) {
+            if (!generalizedCardAbilitySystem) return false;
+            
+            try {
+                const parsed = generalizedCardAbilitySystem.parseCardAbilities(card);
+                if (!parsed.abilities || parsed.abilities.length === 0) return true;
+                
+                // Check if any ability can be played in current phase using Master Execution Engine
+                return parsed.abilities.some(ability => {
+                    if (!masterExecutionEngine) return true;
+                    
+                    const context = { 
+                        phase: currentPhase, 
+                        playerIndex: 0,
+                        cardData: card 
+                    };
+                    
+                    return masterExecutionEngine.canExecuteInContext(ability, context);
+                });
+                
+            } catch (error) {
+                log(`❌ Error checking card playability: ${error.message}`);
+                return false;
+            }
+        }
+        
+        // Play a card (show abilities popup)
+        function playCard(card) {
+            currentCard = card;
+            
+            log(`🎴 Attempting to play: ${card.name}`);
+            
+            if (!canPlayCard(card)) {
+                log(`❌ Cannot play ${card.name} in ${currentPhase} phase`);
+                alert(`Cannot play ${card.name} during ${currentPhase} phase!`);
+                return;
+            }
+            
+            // Parse card abilities using the real parser
+            const parsed = generalizedCardAbilitySystem.parseCardAbilities(card);
+            
+            // Show abilities popup
+            showAbilityPopup(card, parsed);
+        }
+        
+        // Show ability execution popup
+        function showAbilityPopup(card, parsedAbilities) {
+            const popup = document.getElementById('ability-popup');
+            const overlay = document.getElementById('overlay');
+            const nameElement = document.getElementById('popup-card-name');
+            const abilitiesElement = document.getElementById('popup-abilities');
+            
+            nameElement.textContent = `${card.name} Abilities`;
+            
+            let abilitiesHtml = '';
+            
+            if (parsedAbilities.abilities && parsedAbilities.abilities.length > 0) {
+                parsedAbilities.abilities.forEach((ability, index) => {
+                    // Check if ability can be executed using Master Execution Engine
+                    let canPlay = true;
+                    let statusText = 'Can Execute';
+                    
+                    if (masterExecutionEngine) {
+                        const context = { 
+                            phase: currentPhase, 
+                            playerIndex: 0,
+                            cardData: card 
+                        };
+                        canPlay = masterExecutionEngine.canExecuteInContext(ability, context);
+                        statusText = canPlay ? 'Can Execute' : 'Wrong Phase/Context';
+                    }
+                    
+                    const statusColor = canPlay ? '#4caf50' : '#f44336';
+                    
+                    // Show detailed ability structure
+                    let abilityDetails = `<strong>${ability.type ? ability.type.toUpperCase() : 'UNKNOWN'}:</strong> ${ability.text || ability.originalText || 'No text'}`;
+                    
+                    if (ability.cost) {
+                        abilityDetails += `<br/><small>💰 Cost: ${JSON.stringify(ability.cost)}</small>`;
+                    }
+                    if (ability.effect) {
+                        abilityDetails += `<br/><small>✨ Effect: ${JSON.stringify(ability.effect)}</small>`;
+                    }
+                    
+                    abilitiesHtml += `
+                        <div class="ability-item" style="border-left-color: ${statusColor}">
+                            ${abilityDetails}
+                            <div style="color: ${statusColor}; font-size: 11px; margin-top: 5px;">
+                                ${statusText} (Current: ${currentPhase})
+                            </div>
+                        </div>
+                    `;
+                });
+            } else {
+                abilitiesHtml = '<div class="ability-item">No abilities found on this card</div>';
+            }
+            
+            if (parsedAbilities.keywords && parsedAbilities.keywords.length > 0) {
+                abilitiesHtml += `
+                    <div class="ability-item" style="border-left-color: #ff9800">
+                        <strong>KEYWORDS:</strong> ${parsedAbilities.keywords.join(', ')}
+                        <div style="color: #ff9800; font-size: 11px; margin-top: 5px;">
+                            Execute Immediately
+                        </div>
+                    </div>
+                `;
+            }
+            
+            abilitiesElement.innerHTML = abilitiesHtml;
+            
+            overlay.style.display = 'block';
+            popup.style.display = 'block';
+        }
+        
+        // Execute card abilities using Master Execution Engine
+        function executeCardAbilities() {
+            if (!currentCard || !generalizedCardAbilitySystem || !masterExecutionEngine) {
+                log('❌ Missing required systems for execution');
+                return;
+            }
+            
+            log(`⚡ === MASTER EXECUTOR: ${currentCard.name} ===`);
+            
+            const parsed = generalizedCardAbilitySystem.parseCardAbilities(currentCard);
+            const context = {
+                phase: currentPhase,
+                playerIndex: 0,
+                cardData: currentCard
+            };
+            
+            let executedCount = 0;
+            
+            if (parsed.abilities && parsed.abilities.length > 0) {
+                parsed.abilities.forEach((ability, index) => {
+                    log(`🔍 Processing ability ${index + 1}: ${ability.type}`);
+                    
+                    try {
+                        const result = masterExecutionEngine.executeAbility(ability, context);
+                        
+                        if (result.success) {
+                            log(`✅ EXECUTED: ${ability.type} ability`);
+                            log(`   Effects: ${result.effects.length} atomic actions performed`);
+                            executedCount++;
+                        } else {
+                            log(`❌ FAILED: ${ability.type} ability - ${result.errors.join(', ')}`);
+                        }
+                        
+                    } catch (error) {
+                        log(`💥 ERROR executing ability: ${error.message}`);
+                    }
+                });
+            }
+            
+            if (parsed.keywords && parsed.keywords.length > 0) {
+                log(`🔥 KEYWORDS FOUND: ${parsed.keywords.join(', ')}`);
+                parsed.keywords.forEach(keyword => {
+                    log(`🚀 KEYWORD: ${keyword} would execute immediately`);
+                });
+            }
+            
+            // Show execution summary
+            log(`📊 EXECUTION SUMMARY:`);
+            log(`   Card: ${currentCard.name}`);
+            log(`   Abilities Executed: ${executedCount}/${parsed.abilities ? parsed.abilities.length : 0}`);
+            log(`   Keywords: ${parsed.keywords ? parsed.keywords.length : 0}`);
+            log(`   Phase: ${currentPhase}`);
+            
+            // Remove card from hand
+            const cardIndex = currentHand.findIndex(c => c.id === currentCard.id);
+            if (cardIndex !== -1) {
+                currentHand.splice(cardIndex, 1);
+                log(`🎴 ${currentCard.name} removed from hand`);
+            }
+            
+            closeAbilityPopup();
+            updateDisplay();
+        }
+        
+        // Close ability popup
+        function closeAbilityPopup() {
+            document.getElementById('overlay').style.display = 'none';
+            document.getElementById('ability-popup').style.display = 'none';
+            currentCard = null;
+        }
+        
+        // Update display
+        function updateDisplay() {
+            const handElement = document.getElementById('hand');
+            const handSizeElement = document.getElementById('hand-size');
+            
+            handSizeElement.textContent = currentHand.length;
+            
+            if (currentHand.length === 0) {
+                handElement.innerHTML = '<div style="grid-column: 1/-1; text-align: center; color: #666; padding: 40px;">No cards in hand. Draw some cards to start testing!</div>';
+                return;
+            }
+            
+            handElement.innerHTML = currentHand.map(card => {
+                const playable = canPlayCard(card);
+                const cardClass = playable ? 'card playable' : 'card not-playable';
+                const statusIcon = playable ? '🟢' : '🔴';
+                
+                const abilities = card.abilities ? card.abilities.slice(0, 2).join('; ') : 'No abilities';
+                const truncatedAbilities = abilities.length > 60 ? abilities.substring(0, 60) + '...' : abilities;
+                
+                return `
+                    <div class="${cardClass}" onclick="playCard(${JSON.stringify(card).replace(/"/g, '&quot;')})">
+                        <div class="card-image">
+                            ${statusIcon}<br/>
+                            ${card.card_type || card.type || 'Unknown'}
+                        </div>
+                        <div class="card-name">${card.name}</div>
+                        <div class="card-type">${card.card_type || card.type || 'Unknown Type'}</div>
+                        <div class="card-abilities">${truncatedAbilities}</div>
+                    </div>
+                `;
+            }).join('');
+        }
+        
+        // Logging function
+        function log(message) {
+            const logDiv = document.getElementById('log');
+            const timestamp = new Date().toLocaleTimeString();
+            logDiv.innerHTML += `\n[${timestamp}] ${message}`;
+            logDiv.scrollTop = logDiv.scrollHeight;
+        }
+        
+        // Initialize when page loads
+        window.addEventListener('load', initializeTester);
+    </script>
+</body>
+</html>

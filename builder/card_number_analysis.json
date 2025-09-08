@@ -1,0 +1,1299 @@
+{
+  "summary": {
+    "totalCards": 10357,
+    "cardsWithNumbers": 10355,
+    "cardsWithoutNumbers": 2,
+    "percentageWithNumbers": "100.0%"
+  },
+  "setAnalysis": [
+    {
+      "set_name": "4 Points Promos",
+      "total_cards": 119,
+      "cards_with_numbers": 119,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "5 Points Promos",
+      "total_cards": 67,
+      "cards_with_numbers": 67,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "6 Points Promos",
+      "total_cards": 72,
+      "cards_with_numbers": 72,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Attack on Titan: Apocalypse",
+      "total_cards": 189,
+      "cards_with_numbers": 189,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Attack on Titan: Apocalypse Alts",
+      "total_cards": 36,
+      "cards_with_numbers": 35,
+      "cards_without_numbers": 1,
+      "min_card_number": "",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Attack on Titan: Apocalypse Chromes",
+      "total_cards": 6,
+      "cards_with_numbers": 6,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "6"
+    },
+    {
+      "set_name": "Attack on Titan: Battle for Humanity",
+      "total_cards": 316,
+      "cards_with_numbers": 316,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Attack on Titan: Battle for Humanity Alts",
+      "total_cards": 45,
+      "cards_with_numbers": 45,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "92"
+    },
+    {
+      "set_name": "Attack on Titan: Battle for Humanity Chromes",
+      "total_cards": 6,
+      "cards_with_numbers": 6,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "6"
+    },
+    {
+      "set_name": "Attack on Titan: Origins of Power",
+      "total_cards": 186,
+      "cards_with_numbers": 186,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Attack on Titan: Origins of power Alts",
+      "total_cards": 37,
+      "cards_with_numbers": 37,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "98"
+    },
+    {
+      "set_name": "Attack on Titan: Origins of power Chromes",
+      "total_cards": 6,
+      "cards_with_numbers": 6,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "6"
+    },
+    {
+      "set_name": "Capcom League Kit",
+      "total_cards": 236,
+      "cards_with_numbers": 236,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Challenger: Cowboy Bebop",
+      "total_cards": 21,
+      "cards_with_numbers": 21,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: Cowboy Bebop Alts",
+      "total_cards": 21,
+      "cards_with_numbers": 21,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: Critical Role Mighty Nein",
+      "total_cards": 21,
+      "cards_with_numbers": 21,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: Critical Role Mighty Nein Alts",
+      "total_cards": 8,
+      "cards_with_numbers": 8,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "6"
+    },
+    {
+      "set_name": "Challenger: Critical Role Vox Machina",
+      "total_cards": 21,
+      "cards_with_numbers": 21,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: Critical Role Vox Machina Alts",
+      "total_cards": 7,
+      "cards_with_numbers": 7,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "8"
+    },
+    {
+      "set_name": "Challenger: Godzilla and Mothra",
+      "total_cards": 22,
+      "cards_with_numbers": 22,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: Godzilla and Mothra Alts",
+      "total_cards": 9,
+      "cards_with_numbers": 9,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: King Ghidorah and Rodan",
+      "total_cards": 22,
+      "cards_with_numbers": 22,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: King Ghidorah and Rodan Alts",
+      "total_cards": 9,
+      "cards_with_numbers": 9,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "6"
+    },
+    {
+      "set_name": "Challenger: My Hero Academia Dark Hero Arc",
+      "total_cards": 20,
+      "cards_with_numbers": 20,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: My Hero Academia Dark Hero Arc Alts",
+      "total_cards": 20,
+      "cards_with_numbers": 20,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: Solo Leveling",
+      "total_cards": 20,
+      "cards_with_numbers": 20,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: Solo Leveling Alts",
+      "total_cards": 20,
+      "cards_with_numbers": 20,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: Star Trek Lower Decks",
+      "total_cards": 85,
+      "cards_with_numbers": 85,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: Star Trek Lower Decks Alts",
+      "total_cards": 32,
+      "cards_with_numbers": 32,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "84"
+    },
+    {
+      "set_name": "Challenger: Street Fighter 6",
+      "total_cards": 42,
+      "cards_with_numbers": 42,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: Trigun Stampede",
+      "total_cards": 21,
+      "cards_with_numbers": 21,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Challenger: Trigun Stampede Alts",
+      "total_cards": 21,
+      "cards_with_numbers": 21,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Champion Promos 1",
+      "total_cards": 23,
+      "cards_with_numbers": 23,
+      "cards_without_numbers": 0,
+      "min_card_number": "101",
+      "max_card_number": "211"
+    },
+    {
+      "set_name": "Champion Promos 2",
+      "total_cards": 5,
+      "cards_with_numbers": 5,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "5"
+    },
+    {
+      "set_name": "Champion Promos 3",
+      "total_cards": 10,
+      "cards_with_numbers": 10,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Champion Promos 4",
+      "total_cards": 16,
+      "cards_with_numbers": 16,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Champion Promos 5",
+      "total_cards": 12,
+      "cards_with_numbers": 12,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Cowboy Bebop",
+      "total_cards": 147,
+      "cards_with_numbers": 147,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Crimson Rampage",
+      "total_cards": 156,
+      "cards_with_numbers": 156,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Critical Role: Heroes of Exandria",
+      "total_cards": 213,
+      "cards_with_numbers": 213,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Critical Role: Heroes of Exandria Alts",
+      "total_cards": 47,
+      "cards_with_numbers": 46,
+      "cards_without_numbers": 1,
+      "min_card_number": "",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Critical Role: Heroes of Exandria Chromes",
+      "total_cards": 8,
+      "cards_with_numbers": 8,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "8"
+    },
+    {
+      "set_name": "DLC 2020",
+      "total_cards": 74,
+      "cards_with_numbers": 74,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Darkstalkers",
+      "total_cards": 77,
+      "cards_with_numbers": 77,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Darkstalkers (2007)",
+      "total_cards": 126,
+      "cards_with_numbers": 126,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Darkstalkers: Realm of Midnight",
+      "total_cards": 99,
+      "cards_with_numbers": 99,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Darkstalkers: Warriors of the night",
+      "total_cards": 147,
+      "cards_with_numbers": 147,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Dim Mak Promos",
+      "total_cards": 3,
+      "cards_with_numbers": 3,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "3"
+    },
+    {
+      "set_name": "Extra Credit Series 4",
+      "total_cards": 7,
+      "cards_with_numbers": 7,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "7"
+    },
+    {
+      "set_name": "Gencon 2019 Promos",
+      "total_cards": 3,
+      "cards_with_numbers": 3,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "3"
+    },
+    {
+      "set_name": "Gencon 2022 Promos",
+      "total_cards": 5,
+      "cards_with_numbers": 5,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "5"
+    },
+    {
+      "set_name": "Gencon 2023 Promos",
+      "total_cards": 6,
+      "cards_with_numbers": 6,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "6"
+    },
+    {
+      "set_name": "Girl Power",
+      "total_cards": 186,
+      "cards_with_numbers": 186,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Girl Power Alts",
+      "total_cards": 59,
+      "cards_with_numbers": 59,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "98"
+    },
+    {
+      "set_name": "Girl Power Chromes",
+      "total_cards": 5,
+      "cards_with_numbers": 5,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "5"
+    },
+    {
+      "set_name": "Grimm in Wonderland Promos",
+      "total_cards": 4,
+      "cards_with_numbers": 4,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "4"
+    },
+    {
+      "set_name": "HLC 2023 Promos",
+      "total_cards": 6,
+      "cards_with_numbers": 6,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "6"
+    },
+    {
+      "set_name": "Heroes Clash",
+      "total_cards": 183,
+      "cards_with_numbers": 183,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Heroes Clash Chromes",
+      "total_cards": 5,
+      "cards_with_numbers": 5,
+      "cards_without_numbers": 0,
+      "min_card_number": "301",
+      "max_card_number": "305"
+    },
+    {
+      "set_name": "Jet Burn",
+      "total_cards": 207,
+      "cards_with_numbers": 207,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Jet Burn Alts",
+      "total_cards": 17,
+      "cards_with_numbers": 17,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Jet Burn Chromes",
+      "total_cards": 5,
+      "cards_with_numbers": 5,
+      "cards_without_numbers": 0,
+      "min_card_number": "301",
+      "max_card_number": "305"
+    },
+    {
+      "set_name": "League of Villains",
+      "total_cards": 190,
+      "cards_with_numbers": 190,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Legacy promos",
+      "total_cards": 168,
+      "cards_with_numbers": 168,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Mega Man",
+      "total_cards": 76,
+      "cards_with_numbers": 76,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "901"
+    },
+    {
+      "set_name": "Mega Man: Battle for Power",
+      "total_cards": 109,
+      "cards_with_numbers": 109,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Mega Man: Rise of the Masters",
+      "total_cards": 150,
+      "cards_with_numbers": 150,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Mortal Kombat",
+      "total_cards": 192,
+      "cards_with_numbers": 192,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "My Hero Academia",
+      "total_cards": 219,
+      "cards_with_numbers": 219,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "My Hero Academia Demo",
+      "total_cards": 18,
+      "cards_with_numbers": 18,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "PHN 2023 Champion Promos",
+      "total_cards": 1,
+      "cards_with_numbers": 1,
+      "cards_without_numbers": 0,
+      "min_card_number": "17",
+      "max_card_number": "17"
+    },
+    {
+      "set_name": "PHN 2023 Contender Promos",
+      "total_cards": 1,
+      "cards_with_numbers": 1,
+      "cards_without_numbers": 0,
+      "min_card_number": "16",
+      "max_card_number": "16"
+    },
+    {
+      "set_name": "PHN 2023 Promos",
+      "total_cards": 15,
+      "cards_with_numbers": 15,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "PTC Promos",
+      "total_cards": 7,
+      "cards_with_numbers": 7,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Penny Arcade",
+      "total_cards": 45,
+      "cards_with_numbers": 45,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Platinum",
+      "total_cards": 247,
+      "cards_with_numbers": 247,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Promo 2020",
+      "total_cards": 31,
+      "cards_with_numbers": 31,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Promo 2022",
+      "total_cards": 1,
+      "cards_with_numbers": 1,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "1"
+    },
+    {
+      "set_name": "Promo 2023",
+      "total_cards": 4,
+      "cards_with_numbers": 4,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "3"
+    },
+    {
+      "set_name": "Promo 2024",
+      "total_cards": 42,
+      "cards_with_numbers": 42,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "91"
+    },
+    {
+      "set_name": "Promo 2025",
+      "total_cards": 8,
+      "cards_with_numbers": 8,
+      "cards_without_numbers": 0,
+      "min_card_number": "48",
+      "max_card_number": "90"
+    },
+    {
+      "set_name": "RLE 2022 Promos",
+      "total_cards": 7,
+      "cards_with_numbers": 7,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "7"
+    },
+    {
+      "set_name": "RLE 2023 Champion Promos",
+      "total_cards": 2,
+      "cards_with_numbers": 2,
+      "cards_without_numbers": 0,
+      "min_card_number": "114",
+      "max_card_number": "6"
+    },
+    {
+      "set_name": "RLE 2023 Contender Promos",
+      "total_cards": 2,
+      "cards_with_numbers": 2,
+      "cards_without_numbers": 0,
+      "min_card_number": "113",
+      "max_card_number": "5"
+    },
+    {
+      "set_name": "RLE 2023 Promos",
+      "total_cards": 15,
+      "cards_with_numbers": 15,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "4"
+    },
+    {
+      "set_name": "RLE 2024 Promos",
+      "total_cards": 12,
+      "cards_with_numbers": 12,
+      "cards_without_numbers": 0,
+      "min_card_number": "10",
+      "max_card_number": "86"
+    },
+    {
+      "set_name": "Red Horizon",
+      "total_cards": 101,
+      "cards_with_numbers": 101,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Red Horizon Intro Deck",
+      "total_cards": 28,
+      "cards_with_numbers": 28,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Red Horizon: Blood Omen",
+      "total_cards": 164,
+      "cards_with_numbers": 164,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Red Horizon: Tides of Vengeance",
+      "total_cards": 178,
+      "cards_with_numbers": 178,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SNK",
+      "total_cards": 144,
+      "cards_with_numbers": 144,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SNK: Flames of Fame",
+      "total_cards": 99,
+      "cards_with_numbers": 99,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SNK: Fortune and Glory",
+      "total_cards": 99,
+      "cards_with_numbers": 99,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SNK: The Cutting Edge",
+      "total_cards": 144,
+      "cards_with_numbers": 144,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SNK: The King of Fighers 2006",
+      "total_cards": 99,
+      "cards_with_numbers": 99,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Seventh Cross",
+      "total_cards": 89,
+      "cards_with_numbers": 89,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "ShadoWar",
+      "total_cards": 144,
+      "cards_with_numbers": 144,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SoulCalibur 3",
+      "total_cards": 143,
+      "cards_with_numbers": 143,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SoulCalibur 3: A Tale of Swords & Souls",
+      "total_cards": 126,
+      "cards_with_numbers": 126,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SoulCalibur 3: Blades of Fury",
+      "total_cards": 90,
+      "cards_with_numbers": 90,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "90"
+    },
+    {
+      "set_name": "SoulCalibur 3: Flash of the Blades",
+      "total_cards": 99,
+      "cards_with_numbers": 99,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SoulCalibur 3: Higher Calibur",
+      "total_cards": 99,
+      "cards_with_numbers": 99,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SoulCalibur 3: Siegfried vs Sophitia",
+      "total_cards": 44,
+      "cards_with_numbers": 44,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "SoulCalibur 3: Soul Arena",
+      "total_cards": 144,
+      "cards_with_numbers": 144,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SoulCalibur 4: Quest of Souls",
+      "total_cards": 99,
+      "cards_with_numbers": 99,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SoulCalibur 4: Tower of Souls",
+      "total_cards": 144,
+      "cards_with_numbers": 144,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SoulCalibur 6",
+      "total_cards": 110,
+      "cards_with_numbers": 110,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "SoulCalibur 6: Libra of Souls",
+      "total_cards": 110,
+      "cards_with_numbers": 110,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Street Fighter",
+      "total_cards": 190,
+      "cards_with_numbers": 190,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Street Fighter (2006)",
+      "total_cards": 143,
+      "cards_with_numbers": 143,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Street Fighter Vs. Darkstalkers",
+      "total_cards": 84,
+      "cards_with_numbers": 84,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Street Fighter vs. Darkstalkers Promo",
+      "total_cards": 2,
+      "cards_with_numbers": 2,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "2"
+    },
+    {
+      "set_name": "Street Fighter: Deadly Ground",
+      "total_cards": 99,
+      "cards_with_numbers": 99,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Street Fighter: Domination",
+      "total_cards": 144,
+      "cards_with_numbers": 144,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Street Fighter: Extreme Rivals",
+      "total_cards": 90,
+      "cards_with_numbers": 90,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "90"
+    },
+    {
+      "set_name": "Street Fighter: Fight For The Future",
+      "total_cards": 99,
+      "cards_with_numbers": 99,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Street Fighter: Ryu vs Akuma",
+      "total_cards": 44,
+      "cards_with_numbers": 44,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Street Fighter: The Dark Path",
+      "total_cards": 144,
+      "cards_with_numbers": 144,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Street Fighter: The Next Level",
+      "total_cards": 90,
+      "cards_with_numbers": 90,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "90"
+    },
+    {
+      "set_name": "Street Fighter: Warrior's Dream",
+      "total_cards": 99,
+      "cards_with_numbers": 99,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Street Fighter: World Warriors",
+      "total_cards": 126,
+      "cards_with_numbers": 126,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Teenage Mutant Ninja Turtles",
+      "total_cards": 192,
+      "cards_with_numbers": 192,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Tekken 6",
+      "total_cards": 99,
+      "cards_with_numbers": 99,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Tekken 8 Clash",
+      "total_cards": 42,
+      "cards_with_numbers": 42,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "The King of Fighters 13",
+      "total_cards": 110,
+      "cards_with_numbers": 110,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "The King of Fighters 13: NeoMax",
+      "total_cards": 110,
+      "cards_with_numbers": 110,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "The King of Fighters 13: Ruler of Time",
+      "total_cards": 112,
+      "cards_with_numbers": 112,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Tri-Swords Promos",
+      "total_cards": 59,
+      "cards_with_numbers": 59,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Undaunted Raid",
+      "total_cards": 182,
+      "cards_with_numbers": 182,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Undaunted Raid Chromes",
+      "total_cards": 5,
+      "cards_with_numbers": 5,
+      "cards_without_numbers": 0,
+      "min_card_number": "301",
+      "max_card_number": "305"
+    },
+    {
+      "set_name": "Unmarked Promos",
+      "total_cards": 1,
+      "cards_with_numbers": 1,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "1"
+    },
+    {
+      "set_name": "Warhammer Online: Age of Reckoning",
+      "total_cards": 16,
+      "cards_with_numbers": 16,
+      "cards_without_numbers": 0,
+      "min_card_number": "19",
+      "max_card_number": "7"
+    },
+    {
+      "set_name": "World of Indines",
+      "total_cards": 99,
+      "cards_with_numbers": 99,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Yu Yu Hakusho",
+      "total_cards": 81,
+      "cards_with_numbers": 81,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "9"
+    },
+    {
+      "set_name": "Yu Yu Hakusho: Dark Tournament",
+      "total_cards": 195,
+      "cards_with_numbers": 195,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Yu Yu Hakusho: Dark Tournament Alts",
+      "total_cards": 6,
+      "cards_with_numbers": 6,
+      "cards_without_numbers": 0,
+      "min_card_number": "137",
+      "max_card_number": "85"
+    },
+    {
+      "set_name": "Yu Yu Hakusho: Dark Tournament Chromes",
+      "total_cards": 4,
+      "cards_with_numbers": 4,
+      "cards_without_numbers": 0,
+      "min_card_number": "1",
+      "max_card_number": "4"
+    },
+    {
+      "set_name": "Yu Yu Hakusho: Dark Tournament Promos",
+      "total_cards": 2,
+      "cards_with_numbers": 2,
+      "cards_without_numbers": 0,
+      "min_card_number": "154",
+      "max_card_number": "72"
+    },
+    {
+      "set_name": "Yu Yu Hakusho: Dark Tournament Retro",
+      "total_cards": 5,
+      "cards_with_numbers": 5,
+      "cards_without_numbers": 0,
+      "min_card_number": "196",
+      "max_card_number": "200"
+    }
+  ],
+  "sampleWithNumbers": [
+    {
+      "id": 10055,
+      "name": "Andrew Olexa",
+      "set_name": "4 Points Promos",
+      "card_number": "1",
+      "type": "Character"
+    },
+    {
+      "id": 10340,
+      "name": "Bleeding Internally",
+      "set_name": "4 Points Promos",
+      "card_number": "1",
+      "type": "Asset"
+    },
+    {
+      "id": 10064,
+      "name": "Seal of Cessation",
+      "set_name": "4 Points Promos",
+      "card_number": "10",
+      "type": "Asset"
+    },
+    {
+      "id": 10154,
+      "name": ":: Ukyo ::",
+      "set_name": "4 Points Promos",
+      "card_number": "100",
+      "type": "Character"
+    },
+    {
+      "id": 10155,
+      "name": "Final Confrontation",
+      "set_name": "4 Points Promos",
+      "card_number": "101",
+      "type": "Action"
+    },
+    {
+      "id": 10156,
+      "name": "Blood Runs True",
+      "set_name": "4 Points Promos",
+      "card_number": "102",
+      "type": "Foundation"
+    },
+    {
+      "id": 10157,
+      "name": "Cutting Edge",
+      "set_name": "4 Points Promos",
+      "card_number": "103",
+      "type": "Foundation"
+    },
+    {
+      "id": 10158,
+      "name": "·::: Mai :::·",
+      "set_name": "4 Points Promos",
+      "card_number": "104",
+      "type": "Character"
+    },
+    {
+      "id": 10159,
+      "name": "·· Ninon ··",
+      "set_name": "4 Points Promos",
+      "card_number": "105",
+      "type": "Character"
+    },
+    {
+      "id": 10160,
+      "name": "·· Rock Howard ··",
+      "set_name": "4 Points Promos",
+      "card_number": "106",
+      "type": "Character"
+    },
+    {
+      "id": 10161,
+      "name": "No I in Team",
+      "set_name": "4 Points Promos",
+      "card_number": "107",
+      "type": "Action"
+    },
+    {
+      "id": 10162,
+      "name": "THE KING OF FIGHTERS 2006",
+      "set_name": "4 Points Promos",
+      "card_number": "108",
+      "type": "Foundation"
+    },
+    {
+      "id": 10163,
+      "name": "Flames of Fame",
+      "set_name": "4 Points Promos",
+      "card_number": "109",
+      "type": "Foundation"
+    },
+    {
+      "id": 10065,
+      "name": "Seal of Completeness",
+      "set_name": "4 Points Promos",
+      "card_number": "11",
+      "type": "Asset"
+    },
+    {
+      "id": 10164,
+      "name": "Counter the Assault",
+      "set_name": "4 Points Promos",
+      "card_number": "110",
+      "type": "Foundation"
+    },
+    {
+      "id": 10165,
+      "name": "· Zhao Daiyu ·",
+      "set_name": "4 Points Promos",
+      "card_number": "111",
+      "type": "Character"
+    },
+    {
+      "id": 10166,
+      "name": "· Lu Chen ·",
+      "set_name": "4 Points Promos",
+      "card_number": "112",
+      "type": "Character"
+    },
+    {
+      "id": 10167,
+      "name": "· Rashotep ·",
+      "set_name": "4 Points Promos",
+      "card_number": "113",
+      "type": "Character"
+    },
+    {
+      "id": 10168,
+      "name": "· Temujin ·",
+      "set_name": "4 Points Promos",
+      "card_number": "114",
+      "type": "Character"
+    },
+    {
+      "id": 10169,
+      "name": "· Yi Shan ·",
+      "set_name": "4 Points Promos",
+      "card_number": "115",
+      "type": "Character"
+    }
+  ],
+  "sampleWithoutNumbers": [
+    {
+      "id": 433,
+      "name": "Mikasa Ackerman, Hizuru's Hope",
+      "set_name": "Attack on Titan: Apocalypse Alts",
+      "card_number": "",
+      "type": "Character"
+    },
+    {
+      "id": 719,
+      "name": "Orphanmaker's Fury",
+      "set_name": "Critical Role: Heroes of Exandria Alts",
+      "card_number": "",
+      "type": "Attack"
+    }
+  ],
+  "setsWithoutNumbers": [
+    {
+      "set_name": "Attack on Titan: Apocalypse Alts",
+      "total_cards": 36,
+      "cards_with_numbers": 35,
+      "cards_without_numbers": 1,
+      "min_card_number": "",
+      "max_card_number": "99"
+    },
+    {
+      "set_name": "Critical Role: Heroes of Exandria Alts",
+      "total_cards": 47,
+      "cards_with_numbers": 46,
+      "cards_without_numbers": 1,
+      "min_card_number": "",
+      "max_card_number": "99"
+    }
+  ],
+  "analysisDate": "2025-09-01T03:46:09.776Z"
+}

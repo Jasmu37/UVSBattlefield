@@ -1,0 +1,590 @@
+{
+  "totalFolders": 64,
+  "processedFolders": 64,
+  "newFolders": 21,
+  "mergedFolders": 41,
+  "skippedFolders": 2,
+  "totalFilesProcessed": 7372,
+  "totalFilesCopied": 4038,
+  "totalFilesSkipped": 3334,
+  "totalErrors": 0,
+  "folderResults": [
+    {
+      "folderName": "cr02",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 213,
+      "filesCopied": 172,
+      "filesSkipped": 41,
+      "errors": []
+    },
+    {
+      "folderName": "cuttingedge",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 144,
+      "filesCopied": 124,
+      "filesSkipped": 20,
+      "errors": []
+    },
+    {
+      "folderName": "darkpath",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 144,
+      "filesCopied": 114,
+      "filesSkipped": 30,
+      "errors": []
+    },
+    {
+      "folderName": "darkstalkers",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 126,
+      "filesCopied": 96,
+      "filesSkipped": 30,
+      "errors": []
+    },
+    {
+      "folderName": "darkstalkerstin",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 77,
+      "filesCopied": 67,
+      "filesSkipped": 10,
+      "errors": []
+    },
+    {
+      "folderName": "deadlyground",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 99,
+      "filesCopied": 79,
+      "filesSkipped": 20,
+      "errors": []
+    },
+    {
+      "folderName": "domination",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 144,
+      "filesCopied": 114,
+      "filesSkipped": 30,
+      "errors": []
+    },
+    {
+      "folderName": "fightfor",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 99,
+      "filesCopied": 77,
+      "filesSkipped": 22,
+      "errors": []
+    },
+    {
+      "folderName": "flamesoffame",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 99,
+      "filesCopied": 66,
+      "filesSkipped": 33,
+      "errors": []
+    },
+    {
+      "folderName": "flashofblades",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 99,
+      "filesCopied": 76,
+      "filesSkipped": 23,
+      "errors": []
+    },
+    {
+      "folderName": "fng",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 99,
+      "filesCopied": 75,
+      "filesSkipped": 24,
+      "errors": []
+    },
+    {
+      "folderName": "highercalibur",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 99,
+      "filesCopied": 55,
+      "filesSkipped": 44,
+      "errors": []
+    },
+    {
+      "folderName": "indines",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 99,
+      "filesCopied": 41,
+      "filesSkipped": 58,
+      "errors": []
+    },
+    {
+      "folderName": "kingoffighters",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 99,
+      "filesCopied": 68,
+      "filesSkipped": 31,
+      "errors": []
+    },
+    {
+      "folderName": "kofxiii",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 110,
+      "filesCopied": 60,
+      "filesSkipped": 50,
+      "errors": []
+    },
+    {
+      "folderName": "legacypromo",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 168,
+      "filesCopied": 89,
+      "filesSkipped": 79,
+      "errors": []
+    },
+    {
+      "folderName": "megaman",
+      "action": "skipped",
+      "reason": "No unique files to copy",
+      "filesProcessed": 41,
+      "filesCopied": 0,
+      "filesSkipped": 41,
+      "errors": []
+    },
+    {
+      "folderName": "mha01",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 219,
+      "filesCopied": 80,
+      "filesSkipped": 139,
+      "errors": []
+    },
+    {
+      "folderName": "mha02",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 156,
+      "filesCopied": 44,
+      "filesSkipped": 112,
+      "errors": []
+    },
+    {
+      "folderName": "mha03",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 183,
+      "filesCopied": 62,
+      "filesSkipped": 121,
+      "errors": []
+    },
+    {
+      "folderName": "mha04",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 195,
+      "filesCopied": 58,
+      "filesSkipped": 137,
+      "errors": []
+    },
+    {
+      "folderName": "mha05",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 182,
+      "filesCopied": 85,
+      "filesSkipped": 97,
+      "errors": []
+    },
+    {
+      "folderName": "mha06",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 207,
+      "filesCopied": 68,
+      "filesSkipped": 139,
+      "errors": []
+    },
+    {
+      "folderName": "mha07",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 197,
+      "filesCopied": 197,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "mhademo",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 18,
+      "filesCopied": 6,
+      "filesSkipped": 12,
+      "errors": []
+    },
+    {
+      "folderName": "mortalkombat",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 188,
+      "filesCopied": 88,
+      "filesSkipped": 100,
+      "errors": []
+    },
+    {
+      "folderName": "neomax",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 110,
+      "filesCopied": 55,
+      "filesSkipped": 55,
+      "errors": []
+    },
+    {
+      "folderName": "nextlevel",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 89,
+      "filesCopied": 89,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "penny",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 45,
+      "filesCopied": 21,
+      "filesSkipped": 24,
+      "errors": []
+    },
+    {
+      "folderName": "platinum",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 246,
+      "filesCopied": 49,
+      "filesSkipped": 197,
+      "errors": []
+    },
+    {
+      "folderName": "realmofmidnight",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 99,
+      "filesCopied": 33,
+      "filesSkipped": 66,
+      "errors": []
+    },
+    {
+      "folderName": "redhorizon",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 99,
+      "filesCopied": 27,
+      "filesSkipped": 72,
+      "errors": []
+    },
+    {
+      "folderName": "rh4p",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 50,
+      "filesCopied": 50,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "rhid01",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 28,
+      "filesCopied": 28,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "riseofmasters",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 149,
+      "filesCopied": 29,
+      "filesSkipped": 120,
+      "errors": []
+    },
+    {
+      "folderName": "rot",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 112,
+      "filesCopied": 31,
+      "filesSkipped": 81,
+      "errors": []
+    },
+    {
+      "folderName": "ryuvsakuma",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 44,
+      "filesCopied": 12,
+      "filesSkipped": 32,
+      "errors": []
+    },
+    {
+      "folderName": "scqos",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "sctos",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 144,
+      "filesCopied": 144,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "sf5",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 189,
+      "filesCopied": 189,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "sf60x",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 42,
+      "filesCopied": 42,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "sfvdarkstalkers",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 2,
+      "filesCopied": 2,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "sfvdarkstarlkers2018",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 85,
+      "filesCopied": 85,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "shadowar",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 144,
+      "filesCopied": 144,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "siegfriedvssophitia",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 44,
+      "filesCopied": 44,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "sl01",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 21,
+      "filesCopied": 21,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "snk",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 144,
+      "filesCopied": 30,
+      "filesSkipped": 114,
+      "errors": []
+    },
+    {
+      "folderName": "soularena",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 144,
+      "filesCopied": 35,
+      "filesSkipped": 109,
+      "errors": []
+    },
+    {
+      "folderName": "soulcalibur3",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 143,
+      "filesCopied": 31,
+      "filesSkipped": 112,
+      "errors": []
+    },
+    {
+      "folderName": "soulcalibur6",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 110,
+      "filesCopied": 110,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "stk0x",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 85,
+      "filesCopied": 85,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "streetfighter",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 143,
+      "filesCopied": 33,
+      "filesSkipped": 110,
+      "errors": []
+    },
+    {
+      "folderName": "taleofswords",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 126,
+      "filesCopied": 126,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "tekken6",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "tk801",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 42,
+      "filesCopied": 42,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "tmnt01",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 142,
+      "filesCopied": 3,
+      "filesSkipped": 139,
+      "errors": []
+    },
+    {
+      "folderName": "tov",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 176,
+      "filesCopied": 19,
+      "filesSkipped": 157,
+      "errors": []
+    },
+    {
+      "folderName": "ts01",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 21,
+      "filesCopied": 21,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "unmarkedpromo",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 1,
+      "filesCopied": 1,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "warriorsdream",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 99,
+      "filesCopied": 17,
+      "filesSkipped": 82,
+      "errors": []
+    },
+    {
+      "folderName": "warriorsofthenight",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 147,
+      "filesCopied": 4,
+      "filesSkipped": 143,
+      "errors": []
+    },
+    {
+      "folderName": "worldwarriors",
+      "action": "new_folder",
+      "reason": "Created new folder",
+      "filesProcessed": 126,
+      "filesCopied": 126,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "yyh",
+      "action": "skipped",
+      "reason": "No unique files to copy",
+      "filesProcessed": 79,
+      "filesCopied": 0,
+      "filesSkipped": 79,
+      "errors": []
+    },
+    {
+      "folderName": "yyhdt",
+      "action": "merged",
+      "reason": "Added unique files to existing folder",
+      "filesProcessed": 200,
+      "filesCopied": 1,
+      "filesSkipped": 199,
+      "errors": []
+    }
+  ],
+  "analysisDate": "2025-09-01T03:54:48.414Z"
+}

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UVS Battlefield - Authentic Board Layout</title>
+    <link rel="stylesheet" href="/game_mode/game_mode.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>UVS Battlefield</h1>
+            <div id="phase-display">
+                <div class="game-phase"><strong>Phase:</strong> START</div>
+                <div class="game-step"><strong>Step:</strong> READY</div>
+                <div class="game-turn"><strong>Turn:</strong> 1</div>
+                <div class="active-player"><strong>Active Player:</strong> Player 1</div>
+            </div>
+            <div class="game-controls">
+                <button id="mulligan-hand">Mulligan Hand</button>
+                <button id="keep-hand">Keep Hand</button>
+                <button id="end-turn" style="display: none;">End Turn</button>
+            </div>
+        </div>
+        
+        <div class="game-info">
+            <div>Turn: <span id="turn">1</span></div>
+            <div>Phase: <span id="phase">Start</span></div>
+            <div>Active Player: <span id="active-player">1</span></div>
+            <div>Step: <span id="step">Ready</span></div>
+        </div>
+        
+        <div class="deck-selection" id="deck-selection" style="display: none;">
+            <h3>Deck Selection</h3>
+            <div class="coin-flip-result" id="coin-flip-result"></div>
+            <div class="deck-grid" id="deck-grid">
+                <!-- Decks will be loaded here -->
+            </div>
+        </div>
+        
+        <div class="ability-display" id="ability-display" style="display: none;">
+            <h3>Available Abilities</h3>
+            <div id="ability-list"></div>
+        </div>
+        
+        <!-- Card Selection Modal -->
+        <div class="card-selection-modal" id="card-selection-modal" style="display: none;">
+            <div class="card-selection-content">
+                <h3 id="card-selection-title">Select Cards</h3>
+                <div id="card-selection-instructions"></div>
+                <div id="card-selection-options" class="card-selection-options"></div>
+                <div class="card-selection-buttons">
+                    <button onclick="confirmCardSelection()" id="confirm-selection-btn">Confirm Selection</button>
+                    <button onclick="cancelCardSelection()" id="cancel-selection-btn">Cancel</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-board">
+            <!-- Player 1 -->
+            <div class="player-area" id="player1">
+                <div class="vitality-tracker">
+                    <span>Player 1 Vitality:</span>
+                    <div class="vitality-numbers">
+                        <div class="vitality-number" data-vitality="20">20</div>
+                        <div class="vitality-number" data-vitality="19">19</div>
+                        <div class="vitality-number" data-vitality="18">18</div>
+                        <div class="vitality-number" data-vitality="17">17</div>
+                        <div class="vitality-number" data-vitality="16">16</div>
+                        <div class="vitality-number" data-vitality="15">15</div>
+                        <div class="vitality-number" data-vitality="14">14</div>
+                        <div class="vitality-number" data-vitality="13">13</div>
+                        <div class="vitality-number" data-vitality="12">12</div>
+                        <div class="vitality-number" data-vitality="11">11</div>
+                        <div class="vitality-number" data-vitality="10">10</div>
+                        <div class="vitality-number" data-vitality="9">9</div>
+                        <div class="vitality-number" data-vitality="8">8</div>
+                        <div class="vitality-number" data-vitality="7">7</div>
+                        <div class="vitality-number" data-vitality="6">6</div>
+                        <div class="vitality-number" data-vitality="5">5</div>
+                        <div class="vitality-number" data-vitality="4">4</div>
+                        <div class="vitality-number" data-vitality="3">3</div>
+                        <div class="vitality-number" data-vitality="2">2</div>
+                        <div class="vitality-number" data-vitality="1">1</div>
+                        <div class="vitality-number" data-vitality="0">0</div>
+                    </div>
+                </div>
+                
+                <div class="uvs-board">
+                    <div class="zone deck-zone">
+                        <div class="zone-label">Deck</div>
+                        <div class="zone-count" id="p1-deck-count">60</div>
+                        <div id="p1-deck"></div>
+                    </div>
+                    
+                    <div class="cardpool-container">
+                        <div class="zone-label">Card Pool</div>
+                        <div class="zone-count" id="p1-pool-count">0</div>
+                        <div id="p1-cardpool" class="cardpool-zone"></div>
+                    </div>
+                    
+                    
+                    <div class="zone assets-zone">
+                        <div class="zone-label">Assets</div>
+                        <div class="zone-count" id="p1-assets-count">0</div>
+                        <div id="p1-assets"></div>
+                    </div>
+                    
+                    <div class="zone discard-zone">
+                        <div class="zone-label">Discard</div>
+                        <div class="zone-count" id="p1-discard-count">0</div>
+                        <div id="p1-discard"></div>
+                    </div>
+                    
+                    <div class="zone character-zone">
+                        <div class="zone-label">Character</div>
+                        <div class="zone-count" id="p1-character-count">0</div>
+                        <div id="p1-character"></div>
+                    </div>
+                    
+                    <div class="zone momentum-zone">
+                        <div class="zone-label">Momentum</div>
+                        <div class="zone-count" id="p1-momentum-count">0</div>
+                        <div id="p1-momentum"></div>
+                    </div>
+                    
+                    <div class="zone removed-zone">
+                        <div class="zone-label">Removed</div>
+                        <div class="zone-count" id="p1-removed-count">0</div>
+                        <div id="p1-removed"></div>
+                    </div>
+                    
+                    <div class="foundations-container">
+                        <div class="zone-label">Foundations</div>
+                        <div class="zone-count" id="p1-foundations-count">0</div>
+                        <div id="p1-foundations" class="foundations-zone"></div>
+                    </div>
+                    
+                </div>
+                
+                <!-- Player 1 Hand Area -->
+                <div class="hand-area" id="p1-hand-area">
+                    <h4>Player 1 Hand</h4>
+                    <div id="p1-hand" class="hand-cards"></div>
+                </div>
+            </div>
+            
+            <!-- Player 2 -->
+            <div class="player-area" id="player2">
+                <div class="vitality-tracker">
+                    <span>Player 2 Vitality:</span>
+                    <div class="vitality-numbers">
+                        <div class="vitality-number" data-vitality="20">20</div>
+                        <div class="vitality-number" data-vitality="19">19</div>
+                        <div class="vitality-number" data-vitality="18">18</div>
+                        <div class="vitality-number" data-vitality="17">17</div>
+                        <div class="vitality-number" data-vitality="16">16</div>
+                        <div class="vitality-number" data-vitality="15">15</div>
+                        <div class="vitality-number" data-vitality="14">14</div>
+                        <div class="vitality-number" data-vitality="13">13</div>
+                        <div class="vitality-number" data-vitality="12">12</div>
+                        <div class="vitality-number" data-vitality="11">11</div>
+                        <div class="vitality-number" data-vitality="10">10</div>
+                        <div class="vitality-number" data-vitality="9">9</div>
+                        <div class="vitality-number" data-vitality="8">8</div>
+                        <div class="vitality-number" data-vitality="7">7</div>
+                        <div class="vitality-number" data-vitality="6">6</div>
+                        <div class="vitality-number" data-vitality="5">5</div>
+                        <div class="vitality-number" data-vitality="4">4</div>
+                        <div class="vitality-number" data-vitality="3">3</div>
+                        <div class="vitality-number" data-vitality="2">2</div>
+                        <div class="vitality-number" data-vitality="1">1</div>
+                        <div class="vitality-number" data-vitality="0">0</div>
+                    </div>
+                </div>
+                
+                <div class="uvs-board">
+                    <div class="zone deck-zone">
+                        <div class="zone-label">Deck</div>
+                        <div class="zone-count" id="p2-deck-count">60</div>
+                        <div id="p2-deck"></div>
+                    </div>
+                    
+                    <div class="cardpool-container">
+                        <div class="zone-label">Card Pool</div>
+                        <div class="zone-count" id="p2-pool-count">0</div>
+                        <div id="p2-cardpool" class="cardpool-zone"></div>
+                    </div>
+                    
+                    
+                    <div class="zone assets-zone">
+                        <div class="zone-label">Assets</div>
+                        <div class="zone-count" id="p2-assets-count">0</div>
+                        <div id="p2-assets"></div>
+                    </div>
+                    
+                    <div class="zone discard-zone">
+                        <div class="zone-label">Discard</div>
+                        <div class="zone-count" id="p2-discard-count">0</div>
+                        <div id="p2-discard"></div>
+                    </div>
+                    
+                    <div class="zone character-zone">
+                        <div class="zone-label">Character</div>
+                        <div class="zone-count" id="p2-character-count">0</div>
+                        <div id="p2-character"></div>
+                    </div>
+                    
+                    <div class="zone momentum-zone">
+                        <div class="zone-label">Momentum</div>
+                        <div class="zone-count" id="p2-momentum-count">0</div>
+                        <div id="p2-momentum"></div>
+                    </div>
+                    
+                    <div class="zone removed-zone">
+                        <div class="zone-label">Removed</div>
+                        <div class="zone-count" id="p2-removed-count">0</div>
+                        <div id="p2-removed"></div>
+                    </div>
+                    
+                    <div class="foundations-container">
+                        <div class="zone-label">Foundations</div>
+                        <div class="zone-count" id="p2-foundations-count">0</div>
+                        <div id="p2-foundations" class="foundations-zone"></div>
+                    </div>
+                    
+                </div>
+                
+                <!-- Player 2 Hand Area -->
+                <div class="hand-area" id="p2-hand-area">
+                    <h4>Player 2 Hand</h4>
+                    <div id="p2-hand" class="hand-cards"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Old global hand area removed - hands now display in individual player areas -->
+    </div>
+
+    <!-- Card Preview Overlay -->
+    <div class="card-preview-overlay" id="card-preview-overlay" onclick="closeCardPreview()">
+        <button class="card-preview-close" onclick="closeCardPreview()">×</button>
+        <img class="card-preview-image" id="card-preview-image" src="" alt="Card Preview" onclick="event.stopPropagation()">
+    </div>
+
+    <!-- Game Mechanics Scripts -->
+    <script src="/game_mode/universal_ability_system.js"></script>
+    <script src="/game_mode/character_ability_integration.js"></script>
+    <script src="/game_mode/generalized_card_ability_system.js"></script>
+    <script src="/game_mode/ability_timing_system.js"></script>
+    <script src="/game_mode/uvs_2025_mechanics.js"></script>
+    <script src="/game_mode/game_integration.js"></script>
+    <script src="/game_mode/advanced_abilities.js"></script>
+    <script src="/game_mode/simple_coin_flip.js"></script>
+    
+    <!-- Additional Game Mechanics -->
+    <!-- COMMENTED OUT: Legacy scripts that interfere with modern deck loading -->
+    <!-- <script src="/game_mode/game_startup_with_abilities.js"></script> -->
+    <!-- <script src="/game_mode/playtest_data.js"></script> -->
+    <script src="/game_mode/advanced_ability_implementation.js"></script>
+    <script src="/game_mode/other_effects_implementation.js"></script>
+    <script src="/game_mode/cancel_effects_implementation.js"></script>
+    <script src="/game_mode/destroy_effects_implementation.js"></script>
+    <!-- <script src="/game_mode/response_abilities_implementation.js"></script> -->
+    <script src="/game_mode/remove_effects_implementation.js"></script>
+    <script src="/game_mode/flip_effects_implementation.js"></script>
+    <script src="/game_mode/commit_effects_implementation.js"></script>
+    <script src="/game_mode/card_image_connector.js"></script>
+    
+    <!-- Core Game Engine -->
+    <script src="/game_mode/game-engine.js"></script>
+    <script src="/game_mode/ui-controller.js"></script>
+    <script src="/game_mode/game_mode.js"></script>
+    
+    <!-- Test Scripts -->
+    <!-- Removed test_sogetsu_abilities.js - temporary debugging file no longer needed -->
+</body>
+</html>

@@ -1,0 +1,435 @@
+{
+  "summary": {
+    "totalFolders": 97,
+    "processedFolders": 97,
+    "totalFilesProcessed": 15039,
+    "totalUniqueKeys": 12657,
+    "totalDuplicatesFound": 2382,
+    "totalDuplicatesRemoved": 2382,
+    "totalErrors": 0,
+    "spaceSaved": "Significant space saved"
+  },
+  "foldersWithDuplicates": [
+    {
+      "folderName": "cr02",
+      "totalFiles": 385,
+      "uniqueKeys": 213,
+      "duplicatesFound": 172,
+      "duplicatesRemoved": 172
+    },
+    {
+      "folderName": "cuttingedge",
+      "totalFiles": 324,
+      "uniqueKeys": 200,
+      "duplicatesFound": 124,
+      "duplicatesRemoved": 124
+    },
+    {
+      "folderName": "darkpath",
+      "totalFiles": 314,
+      "uniqueKeys": 200,
+      "duplicatesFound": 114,
+      "duplicatesRemoved": 114
+    },
+    {
+      "folderName": "domination",
+      "totalFiles": 314,
+      "uniqueKeys": 200,
+      "duplicatesFound": 114,
+      "duplicatesRemoved": 114
+    },
+    {
+      "folderName": "darkstalkers",
+      "totalFiles": 296,
+      "uniqueKeys": 200,
+      "duplicatesFound": 96,
+      "duplicatesRemoved": 96
+    },
+    {
+      "folderName": "legacypromo",
+      "totalFiles": 289,
+      "uniqueKeys": 200,
+      "duplicatesFound": 89,
+      "duplicatesRemoved": 89
+    },
+    {
+      "folderName": "mortalkombat",
+      "totalFiles": 288,
+      "uniqueKeys": 200,
+      "duplicatesFound": 88,
+      "duplicatesRemoved": 88
+    },
+    {
+      "folderName": "mha05",
+      "totalFiles": 301,
+      "uniqueKeys": 216,
+      "duplicatesFound": 85,
+      "duplicatesRemoved": 85
+    },
+    {
+      "folderName": "mha01",
+      "totalFiles": 310,
+      "uniqueKeys": 230,
+      "duplicatesFound": 80,
+      "duplicatesRemoved": 80
+    },
+    {
+      "folderName": "deadlyground",
+      "totalFiles": 279,
+      "uniqueKeys": 200,
+      "duplicatesFound": 79,
+      "duplicatesRemoved": 79
+    },
+    {
+      "folderName": "fightfor",
+      "totalFiles": 277,
+      "uniqueKeys": 200,
+      "duplicatesFound": 77,
+      "duplicatesRemoved": 77
+    },
+    {
+      "folderName": "flashofblades",
+      "totalFiles": 276,
+      "uniqueKeys": 200,
+      "duplicatesFound": 76,
+      "duplicatesRemoved": 76
+    },
+    {
+      "folderName": "fng",
+      "totalFiles": 275,
+      "uniqueKeys": 200,
+      "duplicatesFound": 75,
+      "duplicatesRemoved": 75
+    },
+    {
+      "folderName": "kingoffighters",
+      "totalFiles": 268,
+      "uniqueKeys": 200,
+      "duplicatesFound": 68,
+      "duplicatesRemoved": 68
+    },
+    {
+      "folderName": "mha06",
+      "totalFiles": 279,
+      "uniqueKeys": 211,
+      "duplicatesFound": 68,
+      "duplicatesRemoved": 68
+    },
+    {
+      "folderName": "darkstalkerstin",
+      "totalFiles": 267,
+      "uniqueKeys": 200,
+      "duplicatesFound": 67,
+      "duplicatesRemoved": 67
+    },
+    {
+      "folderName": "flamesoffame",
+      "totalFiles": 266,
+      "uniqueKeys": 200,
+      "duplicatesFound": 66,
+      "duplicatesRemoved": 66
+    },
+    {
+      "folderName": "mha03",
+      "totalFiles": 292,
+      "uniqueKeys": 230,
+      "duplicatesFound": 62,
+      "duplicatesRemoved": 62
+    },
+    {
+      "folderName": "kofxiii",
+      "totalFiles": 262,
+      "uniqueKeys": 202,
+      "duplicatesFound": 60,
+      "duplicatesRemoved": 60
+    },
+    {
+      "folderName": "mha04",
+      "totalFiles": 300,
+      "uniqueKeys": 242,
+      "duplicatesFound": 58,
+      "duplicatesRemoved": 58
+    },
+    {
+      "folderName": "highercalibur",
+      "totalFiles": 255,
+      "uniqueKeys": 200,
+      "duplicatesFound": 55,
+      "duplicatesRemoved": 55
+    },
+    {
+      "folderName": "neomax",
+      "totalFiles": 257,
+      "uniqueKeys": 202,
+      "duplicatesFound": 55,
+      "duplicatesRemoved": 55
+    },
+    {
+      "folderName": "platinum",
+      "totalFiles": 296,
+      "uniqueKeys": 247,
+      "duplicatesFound": 49,
+      "duplicatesRemoved": 49
+    },
+    {
+      "folderName": "mha02",
+      "totalFiles": 274,
+      "uniqueKeys": 230,
+      "duplicatesFound": 44,
+      "duplicatesRemoved": 44
+    },
+    {
+      "folderName": "indines",
+      "totalFiles": 241,
+      "uniqueKeys": 200,
+      "duplicatesFound": 41,
+      "duplicatesRemoved": 41
+    },
+    {
+      "folderName": "megaman",
+      "totalFiles": 236,
+      "uniqueKeys": 201,
+      "duplicatesFound": 35,
+      "duplicatesRemoved": 35
+    },
+    {
+      "folderName": "soularena",
+      "totalFiles": 235,
+      "uniqueKeys": 200,
+      "duplicatesFound": 35,
+      "duplicatesRemoved": 35
+    },
+    {
+      "folderName": "realmofmidnight",
+      "totalFiles": 233,
+      "uniqueKeys": 200,
+      "duplicatesFound": 33,
+      "duplicatesRemoved": 33
+    },
+    {
+      "folderName": "streetfighter",
+      "totalFiles": 233,
+      "uniqueKeys": 200,
+      "duplicatesFound": 33,
+      "duplicatesRemoved": 33
+    },
+    {
+      "folderName": "rot",
+      "totalFiles": 235,
+      "uniqueKeys": 204,
+      "duplicatesFound": 31,
+      "duplicatesRemoved": 31
+    },
+    {
+      "folderName": "soulcalibur3",
+      "totalFiles": 231,
+      "uniqueKeys": 200,
+      "duplicatesFound": 31,
+      "duplicatesRemoved": 31
+    },
+    {
+      "folderName": "snk",
+      "totalFiles": 230,
+      "uniqueKeys": 200,
+      "duplicatesFound": 30,
+      "duplicatesRemoved": 30
+    },
+    {
+      "folderName": "riseofmasters",
+      "totalFiles": 235,
+      "uniqueKeys": 206,
+      "duplicatesFound": 29,
+      "duplicatesRemoved": 29
+    },
+    {
+      "folderName": "redhorizon",
+      "totalFiles": 227,
+      "uniqueKeys": 200,
+      "duplicatesFound": 27,
+      "duplicatesRemoved": 27
+    },
+    {
+      "folderName": "6pointpromo",
+      "totalFiles": 72,
+      "uniqueKeys": 48,
+      "duplicatesFound": 24,
+      "duplicatesRemoved": 24
+    },
+    {
+      "folderName": "penny",
+      "totalFiles": 66,
+      "uniqueKeys": 45,
+      "duplicatesFound": 21,
+      "duplicatesRemoved": 21
+    },
+    {
+      "folderName": "tov",
+      "totalFiles": 219,
+      "uniqueKeys": 200,
+      "duplicatesFound": 19,
+      "duplicatesRemoved": 19
+    },
+    {
+      "folderName": "warriorsdream",
+      "totalFiles": 217,
+      "uniqueKeys": 200,
+      "duplicatesFound": 17,
+      "duplicatesRemoved": 17
+    },
+    {
+      "folderName": "aot03",
+      "totalFiles": 203,
+      "uniqueKeys": 189,
+      "duplicatesFound": 14,
+      "duplicatesRemoved": 14
+    },
+    {
+      "folderName": "aot01",
+      "totalFiles": 329,
+      "uniqueKeys": 316,
+      "duplicatesFound": 13,
+      "duplicatesRemoved": 13
+    },
+    {
+      "folderName": "ryuvsakuma",
+      "totalFiles": 212,
+      "uniqueKeys": 200,
+      "duplicatesFound": 12,
+      "duplicatesRemoved": 12
+    },
+    {
+      "folderName": "mhademo",
+      "totalFiles": 206,
+      "uniqueKeys": 200,
+      "duplicatesFound": 6,
+      "duplicatesRemoved": 6
+    },
+    {
+      "folderName": "warriorsofthenight",
+      "totalFiles": 207,
+      "uniqueKeys": 203,
+      "duplicatesFound": 4,
+      "duplicatesRemoved": 4
+    },
+    {
+      "folderName": "tmnt01",
+      "totalFiles": 145,
+      "uniqueKeys": 142,
+      "duplicatesFound": 3,
+      "duplicatesRemoved": 3
+    },
+    {
+      "folderName": "mha08",
+      "totalFiles": 21,
+      "uniqueKeys": 20,
+      "duplicatesFound": 1,
+      "duplicatesRemoved": 1
+    },
+    {
+      "folderName": "sl01",
+      "totalFiles": 21,
+      "uniqueKeys": 20,
+      "duplicatesFound": 1,
+      "duplicatesRemoved": 1
+    },
+    {
+      "folderName": "yyhdt",
+      "totalFiles": 201,
+      "uniqueKeys": 200,
+      "duplicatesFound": 1,
+      "duplicatesRemoved": 1
+    }
+  ],
+  "sampleDuplicateGroups": [
+    {
+      "folder": "6pointpromo",
+      "key": "6pointpromo_020",
+      "files": [
+        "Agent_Team_6pointpromo_020.jpg",
+        "Sasha_6pointpromo_020.jpg"
+      ],
+      "count": 2
+    },
+    {
+      "folder": "6pointpromo",
+      "key": "6pointpromo_003",
+      "files": [
+        "Aircraft_Carrier_Trautman_6pointpromo_003.jpg",
+        "Kirk_Polka_6pointpromo_003.jpg"
+      ],
+      "count": 2
+    },
+    {
+      "folder": "6pointpromo",
+      "key": "6pointpromo_021",
+      "files": [
+        "An_Unheard_Voice_6pointpromo_021.jpg",
+        "Zi_Mei_6pointpromo_021.jpg"
+      ],
+      "count": 2
+    },
+    {
+      "folder": "6pointpromo",
+      "key": "6pointpromo_001",
+      "files": [
+        "Approaching_Armada_6pointpromo_001.jpg",
+        "Nehtali_6pointpromo_001.jpg"
+      ],
+      "count": 2
+    },
+    {
+      "folder": "6pointpromo",
+      "key": "6pointpromo_019",
+      "files": [
+        "A_Brothers_Concern_6pointpromo_019.jpg",
+        "Zhao_Daiyu_6pointpromo_019.jpg"
+      ],
+      "count": 2
+    },
+    {
+      "folder": "6pointpromo",
+      "key": "6pointpromo_007",
+      "files": [
+        "Bastet_6pointpromo_007.jpg",
+        "Roses_Piano_6pointpromo_007.jpg"
+      ],
+      "count": 2
+    },
+    {
+      "folder": "6pointpromo",
+      "key": "6pointpromo_004",
+      "files": [
+        "Bernstein_Stadium_6pointpromo_004.jpg",
+        "Mike_Lowe_6pointpromo_004.jpg"
+      ],
+      "count": 2
+    },
+    {
+      "folder": "6pointpromo",
+      "key": "6pointpromo_022",
+      "files": [
+        "Bojutsu_Arts_6pointpromo_022.jpg",
+        "Truong_6pointpromo_022.jpg"
+      ],
+      "count": 2
+    },
+    {
+      "folder": "6pointpromo",
+      "key": "6pointpromo_023",
+      "files": [
+        "Clandestine_Research_6pointpromo_023.jpg",
+        "Red_Horizon_6pointpromo_023.jpg"
+      ],
+      "count": 2
+    },
+    {
+      "folder": "6pointpromo",
+      "key": "6pointpromo_013",
+      "files": [
+        "Clark_6pointpromo_013.jpg",
+        "Smug_Satisfaction_6pointpromo_013.jpg"
+      ],
+      "count": 2
+    }
+  ]
+}

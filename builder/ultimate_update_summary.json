@@ -1,0 +1,277 @@
+{
+  "summary": {
+    "totalFolders": 97,
+    "processedFolders": 94,
+    "totalFilesProcessed": 12590,
+    "totalMatchesFound": 9327,
+    "totalUpdatesMade": 9327,
+    "totalErrors": 0,
+    "totalUnmatchedFiles": 3263,
+    "successRate": "74.1%"
+  },
+  "topFolders": [
+    {
+      "folderName": "platinum",
+      "databaseSetName": "Platinum",
+      "status": "completed",
+      "filesProcessed": 247,
+      "matchesFound": 247,
+      "updatesMade": 247,
+      "errors": 0,
+      "unmatchedCount": 0
+    },
+    {
+      "folderName": "capcomleaguekit",
+      "databaseSetName": "Capcom League Kit",
+      "status": "completed",
+      "filesProcessed": 236,
+      "matchesFound": 236,
+      "updatesMade": 236,
+      "errors": 0,
+      "unmatchedCount": 0
+    },
+    {
+      "folderName": "mha01",
+      "databaseSetName": "My Hero Academia",
+      "status": "completed",
+      "filesProcessed": 230,
+      "matchesFound": 219,
+      "updatesMade": 219,
+      "errors": 0,
+      "unmatchedCount": 11
+    },
+    {
+      "folderName": "cr02",
+      "databaseSetName": "Critical Role: Heroes of Exandria",
+      "status": "completed",
+      "filesProcessed": 213,
+      "matchesFound": 213,
+      "updatesMade": 213,
+      "errors": 0,
+      "unmatchedCount": 0
+    },
+    {
+      "folderName": "mha06",
+      "databaseSetName": "Jet Burn",
+      "status": "completed",
+      "filesProcessed": 211,
+      "matchesFound": 207,
+      "updatesMade": 207,
+      "errors": 0,
+      "unmatchedCount": 4
+    },
+    {
+      "folderName": "aot02",
+      "databaseSetName": "Attack on Titan: Battle for Humanity",
+      "status": "completed",
+      "filesProcessed": 200,
+      "matchesFound": 200,
+      "updatesMade": 200,
+      "errors": 0,
+      "unmatchedCount": 0
+    },
+    {
+      "folderName": "yyhdt",
+      "databaseSetName": "Yu Yu Hakusho: Dark Tournament",
+      "status": "completed",
+      "filesProcessed": 200,
+      "matchesFound": 195,
+      "updatesMade": 195,
+      "errors": 0,
+      "unmatchedCount": 5
+    },
+    {
+      "folderName": "mha04",
+      "databaseSetName": "League of Villains",
+      "status": "completed",
+      "filesProcessed": 242,
+      "matchesFound": 190,
+      "updatesMade": 190,
+      "errors": 0,
+      "unmatchedCount": 52
+    },
+    {
+      "folderName": "mortalkombat",
+      "databaseSetName": "Mortal Kombat",
+      "status": "completed",
+      "filesProcessed": 200,
+      "matchesFound": 190,
+      "updatesMade": 190,
+      "errors": 0,
+      "unmatchedCount": 10
+    },
+    {
+      "folderName": "aot03",
+      "databaseSetName": "Attack on Titan: Apocalypse",
+      "status": "completed",
+      "filesProcessed": 189,
+      "matchesFound": 189,
+      "updatesMade": 189,
+      "errors": 0,
+      "unmatchedCount": 0
+    }
+  ],
+  "noMatchFolders": [],
+  "sampleUnmatchedFiles": [
+    {
+      "filename": "Adaptive_Strategy_aot01_340.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "340",
+      "normalizedCardNumber": "340",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Adjusting_the_Plan_aot01_260.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "260",
+      "normalizedCardNumber": "260",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Armins_Fate_aot01_217.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "217",
+      "normalizedCardNumber": "217",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Armin_Arlert_Scared_Strategist_aot01_332.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "332",
+      "normalizedCardNumber": "332",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Armored_Titan_Attacks_aot01_284.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "284",
+      "normalizedCardNumber": "284",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Attack_Titans_Strength_aot01_352.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "352",
+      "normalizedCardNumber": "352",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Attack_Titans_Wide-Swinging_Blow_aot01_350.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "350",
+      "normalizedCardNumber": "350",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Attack_Titan_Attacks_aot01_285.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "285",
+      "normalizedCardNumber": "285",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Attack_Titan_Ferocious_Challenger_aot01_331.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "331",
+      "normalizedCardNumber": "331",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "A_Titan_Large_aot01_283.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "283",
+      "normalizedCardNumber": "283",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "A_Titan_Medium_aot01_294.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "294",
+      "normalizedCardNumber": "294",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "A_Titan_Small_aot01_295.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "295",
+      "normalizedCardNumber": "295",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Backed_into_a_Corner_aot01_237.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "237",
+      "normalizedCardNumber": "237",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Bar_the_Door_aot01_261.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "261",
+      "normalizedCardNumber": "261",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Battlefield_Aid_aot01_341.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "341",
+      "normalizedCardNumber": "341",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Battle_While_Bandaged_aot01_195.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "195",
+      "normalizedCardNumber": "195",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Boring_Respite_aot01_218.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "218",
+      "normalizedCardNumber": "218",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Bright-Eyed_Dreams_aot01_219.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "219",
+      "normalizedCardNumber": "219",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Clearing_the_Way_aot01_335.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "335",
+      "normalizedCardNumber": "335",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    },
+    {
+      "filename": "Clear_the_Perimeter_aot01_238.jpg",
+      "parsedSetCode": "aot01",
+      "parsedCardNumber": "238",
+      "normalizedCardNumber": "238",
+      "databaseSetName": "Attack on Titan: Origins of Power",
+      "reason": "No matching card found in database"
+    }
+  ]
+}

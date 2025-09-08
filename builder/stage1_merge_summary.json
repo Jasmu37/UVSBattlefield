@@ -1,0 +1,483 @@
+{
+  "summary": {
+    "totalExactMatches": 47,
+    "foldersProcessed": 47,
+    "totalFilesCopied": 6320,
+    "totalFilesSkipped": 0,
+    "successRate": "100.0%"
+  },
+  "exactMatches": [
+    "4pointpromo",
+    "aot02",
+    "battleforpower",
+    "capcomleaguekit",
+    "cr02",
+    "cuttingedge",
+    "darkpath",
+    "darkstalkers",
+    "darkstalkerstin",
+    "deadlyground",
+    "domination",
+    "fightfor",
+    "flamesoffame",
+    "flashofblades",
+    "fng",
+    "highercalibur",
+    "indines",
+    "kingoffighters",
+    "kofxiii",
+    "legacypromo",
+    "megaman",
+    "mha01",
+    "mha02",
+    "mha03",
+    "mha04",
+    "mha05",
+    "mha06",
+    "mhademo",
+    "mortalkombat",
+    "neomax",
+    "penny",
+    "platinum",
+    "realmofmidnight",
+    "redhorizon",
+    "riseofmasters",
+    "rot",
+    "ryuvsakuma",
+    "snk",
+    "soularena",
+    "soulcalibur3",
+    "streetfighter",
+    "tmnt01",
+    "tov",
+    "warriorsdream",
+    "warriorsofthenight",
+    "yyh",
+    "yyhdt"
+  ],
+  "folderResults": [
+    {
+      "folderName": "4pointpromo",
+      "combinedFiles": 117,
+      "scrapedFiles": 117,
+      "uniqueFiles": 117,
+      "filesCopied": 117,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "aot02",
+      "combinedFiles": 195,
+      "scrapedFiles": 200,
+      "uniqueFiles": 195,
+      "filesCopied": 195,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "battleforpower",
+      "combinedFiles": 109,
+      "scrapedFiles": 200,
+      "uniqueFiles": 109,
+      "filesCopied": 109,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "capcomleaguekit",
+      "combinedFiles": 236,
+      "scrapedFiles": 200,
+      "uniqueFiles": 236,
+      "filesCopied": 236,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "cr02",
+      "combinedFiles": 213,
+      "scrapedFiles": 200,
+      "uniqueFiles": 213,
+      "filesCopied": 213,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "cuttingedge",
+      "combinedFiles": 144,
+      "scrapedFiles": 200,
+      "uniqueFiles": 144,
+      "filesCopied": 144,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "darkpath",
+      "combinedFiles": 144,
+      "scrapedFiles": 200,
+      "uniqueFiles": 144,
+      "filesCopied": 144,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "darkstalkers",
+      "combinedFiles": 126,
+      "scrapedFiles": 200,
+      "uniqueFiles": 126,
+      "filesCopied": 126,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "darkstalkerstin",
+      "combinedFiles": 77,
+      "scrapedFiles": 200,
+      "uniqueFiles": 77,
+      "filesCopied": 77,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "deadlyground",
+      "combinedFiles": 99,
+      "scrapedFiles": 200,
+      "uniqueFiles": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "domination",
+      "combinedFiles": 144,
+      "scrapedFiles": 200,
+      "uniqueFiles": 144,
+      "filesCopied": 144,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "fightfor",
+      "combinedFiles": 99,
+      "scrapedFiles": 200,
+      "uniqueFiles": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "flamesoffame",
+      "combinedFiles": 99,
+      "scrapedFiles": 200,
+      "uniqueFiles": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "flashofblades",
+      "combinedFiles": 99,
+      "scrapedFiles": 200,
+      "uniqueFiles": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "fng",
+      "combinedFiles": 99,
+      "scrapedFiles": 200,
+      "uniqueFiles": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "highercalibur",
+      "combinedFiles": 99,
+      "scrapedFiles": 200,
+      "uniqueFiles": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "indines",
+      "combinedFiles": 99,
+      "scrapedFiles": 200,
+      "uniqueFiles": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "kingoffighters",
+      "combinedFiles": 99,
+      "scrapedFiles": 200,
+      "uniqueFiles": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "kofxiii",
+      "combinedFiles": 110,
+      "scrapedFiles": 200,
+      "uniqueFiles": 110,
+      "filesCopied": 110,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "legacypromo",
+      "combinedFiles": 168,
+      "scrapedFiles": 200,
+      "uniqueFiles": 168,
+      "filesCopied": 168,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "megaman",
+      "combinedFiles": 76,
+      "scrapedFiles": 200,
+      "uniqueFiles": 76,
+      "filesCopied": 76,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "mha01",
+      "combinedFiles": 219,
+      "scrapedFiles": 200,
+      "uniqueFiles": 219,
+      "filesCopied": 219,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "mha02",
+      "combinedFiles": 156,
+      "scrapedFiles": 200,
+      "uniqueFiles": 156,
+      "filesCopied": 156,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "mha03",
+      "combinedFiles": 183,
+      "scrapedFiles": 200,
+      "uniqueFiles": 183,
+      "filesCopied": 183,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "mha04",
+      "combinedFiles": 195,
+      "scrapedFiles": 200,
+      "uniqueFiles": 195,
+      "filesCopied": 195,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "mha05",
+      "combinedFiles": 182,
+      "scrapedFiles": 200,
+      "uniqueFiles": 182,
+      "filesCopied": 182,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "mha06",
+      "combinedFiles": 207,
+      "scrapedFiles": 200,
+      "uniqueFiles": 207,
+      "filesCopied": 207,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "mhademo",
+      "combinedFiles": 18,
+      "scrapedFiles": 200,
+      "uniqueFiles": 18,
+      "filesCopied": 18,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "mortalkombat",
+      "combinedFiles": 188,
+      "scrapedFiles": 200,
+      "uniqueFiles": 188,
+      "filesCopied": 188,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "neomax",
+      "combinedFiles": 110,
+      "scrapedFiles": 200,
+      "uniqueFiles": 110,
+      "filesCopied": 110,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "penny",
+      "combinedFiles": 45,
+      "scrapedFiles": 45,
+      "uniqueFiles": 45,
+      "filesCopied": 45,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "platinum",
+      "combinedFiles": 246,
+      "scrapedFiles": 200,
+      "uniqueFiles": 246,
+      "filesCopied": 246,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "realmofmidnight",
+      "combinedFiles": 99,
+      "scrapedFiles": 200,
+      "uniqueFiles": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "redhorizon",
+      "combinedFiles": 99,
+      "scrapedFiles": 200,
+      "uniqueFiles": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "riseofmasters",
+      "combinedFiles": 149,
+      "scrapedFiles": 200,
+      "uniqueFiles": 149,
+      "filesCopied": 149,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "rot",
+      "combinedFiles": 112,
+      "scrapedFiles": 200,
+      "uniqueFiles": 112,
+      "filesCopied": 112,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "ryuvsakuma",
+      "combinedFiles": 44,
+      "scrapedFiles": 200,
+      "uniqueFiles": 44,
+      "filesCopied": 44,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "snk",
+      "combinedFiles": 144,
+      "scrapedFiles": 200,
+      "uniqueFiles": 144,
+      "filesCopied": 144,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "soularena",
+      "combinedFiles": 144,
+      "scrapedFiles": 200,
+      "uniqueFiles": 144,
+      "filesCopied": 144,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "soulcalibur3",
+      "combinedFiles": 143,
+      "scrapedFiles": 200,
+      "uniqueFiles": 143,
+      "filesCopied": 143,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "streetfighter",
+      "combinedFiles": 143,
+      "scrapedFiles": 200,
+      "uniqueFiles": 143,
+      "filesCopied": 143,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "tmnt01",
+      "combinedFiles": 142,
+      "scrapedFiles": 36,
+      "uniqueFiles": 142,
+      "filesCopied": 142,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "tov",
+      "combinedFiles": 176,
+      "scrapedFiles": 200,
+      "uniqueFiles": 176,
+      "filesCopied": 176,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "warriorsdream",
+      "combinedFiles": 99,
+      "scrapedFiles": 200,
+      "uniqueFiles": 99,
+      "filesCopied": 99,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "warriorsofthenight",
+      "combinedFiles": 147,
+      "scrapedFiles": 200,
+      "uniqueFiles": 147,
+      "filesCopied": 147,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "yyh",
+      "combinedFiles": 79,
+      "scrapedFiles": 200,
+      "uniqueFiles": 79,
+      "filesCopied": 79,
+      "filesSkipped": 0,
+      "errors": []
+    },
+    {
+      "folderName": "yyhdt",
+      "combinedFiles": 200,
+      "scrapedFiles": 200,
+      "uniqueFiles": 200,
+      "filesCopied": 200,
+      "filesSkipped": 0,
+      "errors": []
+    }
+  ]
+}

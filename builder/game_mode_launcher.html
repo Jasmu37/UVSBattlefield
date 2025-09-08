@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UVS Game Launcher</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            color: white;
+        }
+
+        .launcher-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.8);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .launcher-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .launcher-header h1 {
+            color: #ff6b35;
+            font-size: 2.5em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .launcher-header p {
+            color: #ccc;
+            font-size: 1.2em;
+            margin: 10px 0 0 0;
+        }
+
+        .deck-selection {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .player-section {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid #ff6b35;
+            border-radius: 10px;
+            padding: 25px;
+        }
+
+        .player-section h2 {
+            color: #ff6b35;
+            text-align: center;
+            margin: 0 0 20px 0;
+            font-size: 1.8em;
+        }
+
+        .deck-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .deck-option {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid #444;
+            border-radius: 8px;
+            padding: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .deck-option:hover {
+            background: rgba(255, 107, 53, 0.2);
+            border-color: #ff6b35;
+            transform: translateY(-2px);
+        }
+
+        .deck-option.selected {
+            background: rgba(255, 107, 53, 0.3);
+            border-color: #ff6b35;
+            box-shadow: 0 0 15px rgba(255, 107, 53, 0.5);
+        }
+
+        .deck-option h4 {
+            color: #ff6b35;
+            margin: 0 0 10px 0;
+            font-size: 16px;
+        }
+
+        .deck-type {
+            color: #ccc;
+            font-size: 12px;
+            margin-bottom: 8px;
+        }
+
+        .deck-count {
+            color: #fff;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .launch-section {
+            text-align: center;
+            padding: 30px;
+            background: rgba(255, 107, 53, 0.1);
+            border-radius: 10px;
+            border: 2px solid #ff6b35;
+        }
+
+        .launch-btn {
+            background: #ff6b35;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.3em;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+
+        .launch-btn:hover {
+            background: #e55a2b;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.4);
+        }
+
+        .launch-btn:disabled {
+            background: #666;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        .status-message {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .status-message.success {
+            background: rgba(46, 204, 113, 0.2);
+            border: 2px solid #2ecc71;
+            color: #2ecc71;
+        }
+
+        .status-message.error {
+            background: rgba(231, 76, 60, 0.2);
+            border: 2px solid #e74c3c;
+            color: #e74c3c;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .spinner {
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            border-top: 4px solid #ff6b35;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="launcher-container">
+        <div class="launcher-header">
+            <h1>🎮 UVS Game Launcher</h1>
+            <p>Select decks for both players and launch your game!</p>
+        </div>
+
+        <div class="deck-selection">
+            <div class="player-section">
+                <h2>👤 Player 1</h2>
+                <div class="deck-grid" id="player1-deck-grid">
+                    <!-- Decks will be loaded here -->
+                </div>
+            </div>
+
+            <div class="player-section">
+                <h2>👤 Player 2</h2>
+                <div class="deck-grid" id="player2-deck-grid">
+                    <!-- Decks will be loaded here -->
+                </div>
+            </div>
+        </div>
+
+        <div class="launch-section">
+            <button id="launch-btn" class="launch-btn" onclick="launchGame()" disabled>
+                🚀 Launch Game
+            </button>
+            
+            <div id="status-message" class="status-message" style="display: none;"></div>
+            
+            <div id="loading" class="loading">
+                <div class="spinner"></div>
+                <p>Loading game...</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Game state
+        let availableDecks = [];
+        let player1Deck = null;
+        let player2Deck = null;
+
+        // Initialize when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🎮 UVS Game Launcher initializing...');
+            loadAvailableDecks();
+        });
+
+        // Load all available decks from the deckbuilder
+        async function loadAvailableDecks() {
+            try {
+                console.log('📋 Loading available decks...');
+                showLoading(true);
+                
+                const response = await fetch('/api/game-decks');
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    availableDecks = data.decks || [];
+                    console.log('✅ Loaded decks:', availableDecks);
+                    
+                    displayDecks();
+                } else {
+                    throw new Error(`Failed to load decks: ${response.statusText}`);
+                }
+            } catch (error) {
+                console.error('❌ Error loading decks:', error);
+                showStatus('Failed to load decks. Please try again.', 'error');
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        // Display decks in both player grids
+        function displayDecks() {
+            if (availableDecks.length === 0) {
+                showStatus('No decks found. Please create some decks first.', 'error');
+                return;
+            }
+
+            // Display in both grids
+            displayDeckGrid('player1-deck-grid', availableDecks);
+            displayDeckGrid('player2-deck-grid', availableDecks);
+            
+            showStatus(`Loaded ${availableDecks.length} decks successfully!`, 'success');
+        }
+
+        // Display decks in a specific grid
+        function displayDeckGrid(gridId, decks) {
+            const grid = document.getElementById(gridId);
+            if (!grid) return;
+
+            grid.innerHTML = decks.map(deck => `
+                <div class="deck-option" onclick="selectDeck('${gridId}', '${deck.filename}')" data-deck-filename="${deck.filename}">
+                    <h4>${deck.name}</h4>
+                    <p class="deck-type">${deck.type || 'Standard'}</p>
+                    <p class="deck-count">${deck.totalCards || 'Unknown'} cards</p>
+                </div>
+            `).join('');
+        }
+
+        // Select a deck for a player
+        function selectDeck(gridId, deckFilename) {
+            const deck = availableDecks.find(d => d.filename === deckFilename);
+            if (!deck) return;
+
+            // Clear previous selection in this grid
+            const grid = document.getElementById(gridId);
+            grid.querySelectorAll('.deck-option').forEach(option => {
+                option.classList.remove('selected');
+            });
+
+            // Select this deck
+            const selectedOption = grid.querySelector(`[data-deck-filename="${deckFilename}"]`);
+            if (selectedOption) {
+                selectedOption.classList.add('selected');
+            }
+
+            // Store selection
+            if (gridId === 'player1-deck-grid') {
+                player1Deck = deck;
+                console.log('🎯 PLAYER 1 DECK SELECTED:', deck.filename);
+                console.log('📋 Player 1 deck details:', deck);
+            } else {
+                player2Deck = deck;
+                console.log('🎯 PLAYER 2 DECK SELECTED:', deck.filename);
+                console.log('📋 Player 2 deck details:', deck);
+            }
+
+            // Check if both players have selected decks
+            updateLaunchButton();
+        }
+
+        // Update launch button state
+        function updateLaunchButton() {
+            const launchBtn = document.getElementById('launch-btn');
+            const canLaunch = player1Deck && player2Deck;
+            
+            launchBtn.disabled = !canLaunch;
+            
+            if (canLaunch) {
+                launchBtn.textContent = `🚀 Launch Game (${player1Deck.name} vs ${player2Deck.name})`;
+                showStatus('Both players have selected decks! Ready to launch.', 'success');
+            } else {
+                launchBtn.textContent = '🚀 Launch Game';
+                if (!player1Deck && !player2Deck) {
+                    showStatus('Please select decks for both players.', 'error');
+                } else if (!player1Deck) {
+                    showStatus('Please select a deck for Player 1.', 'error');
+                } else {
+                    showStatus('Please select a deck for Player 2.', 'error');
+                }
+            }
+        }
+
+        // Launch the game
+        function launchGame() {
+            if (!player1Deck || !player2Deck) {
+                showStatus('Please select decks for both players first.', 'error');
+                return;
+            }
+
+            console.log('🚀 LAUNCH GAME BUTTON CLICKED');
+            console.log('🎮 GAME STARTING WITH DECKS:');
+            console.log('   Player 1:', player1Deck.filename, '(', player1Deck.name, ')');
+            console.log('   Player 2:', player2Deck.filename, '(', player2Deck.name, ')');
+            console.log('📊 Full deck objects:', { player1: player1Deck, player2: player2Deck });
+
+            // Launch with both players' decks
+            const gameUrl = `/game_mode/game_mode.html?player1=${encodeURIComponent(player1Deck.filename)}&player2=${encodeURIComponent(player2Deck.filename)}`;
+            
+            console.log('🔗 Constructed game URL:', gameUrl);
+            console.log('🔗 Full URL will be:', window.location.origin + gameUrl);
+            
+            showStatus('Launching game...', 'success');
+            showLoading(true);
+            
+            // Launch in new window/tab
+            setTimeout(() => {
+                console.log('🚀 Opening game mode at URL:', gameUrl);
+                window.open(gameUrl, '_blank');
+                showLoading(false);
+            }, 1000);
+        }
+
+        // Show/hide loading indicator
+        function showLoading(show) {
+            const loading = document.getElementById('loading');
+            loading.style.display = show ? 'block' : 'none';
+        }
+
+        // Show status message
+        function showStatus(message, type) {
+            const statusDiv = document.getElementById('status-message');
+            statusDiv.textContent = message;
+            statusDiv.className = `status-message ${type}`;
+            statusDiv.style.display = 'block';
+            
+            // Auto-hide after 5 seconds
+            setTimeout(() => {
+                statusDiv.style.display = 'none';
+            }, 5000);
+        }
+
+        console.log('🎮 UVS Game Launcher script loaded');
+    </script>
+</body>
+</html>

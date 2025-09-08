@@ -1,0 +1,615 @@
+{
+  "summary": {
+    "totalSetFolders": 97,
+    "totalImages": 12657,
+    "averageImagesPerSet": 130,
+    "maxImagesInSet": 316,
+    "minImagesInSet": 1
+  },
+  "setCodes": [
+    {
+      "setCode": "aot01",
+      "imageCount": 316
+    },
+    {
+      "setCode": "platinum",
+      "imageCount": 247
+    },
+    {
+      "setCode": "mha04",
+      "imageCount": 242
+    },
+    {
+      "setCode": "capcomleaguekit",
+      "imageCount": 236
+    },
+    {
+      "setCode": "mha01",
+      "imageCount": 230
+    },
+    {
+      "setCode": "mha02",
+      "imageCount": 230
+    },
+    {
+      "setCode": "mha03",
+      "imageCount": 230
+    },
+    {
+      "setCode": "mha05",
+      "imageCount": 216
+    },
+    {
+      "setCode": "cr02",
+      "imageCount": 213
+    },
+    {
+      "setCode": "mha06",
+      "imageCount": 211
+    },
+    {
+      "setCode": "riseofmasters",
+      "imageCount": 206
+    },
+    {
+      "setCode": "rot",
+      "imageCount": 204
+    },
+    {
+      "setCode": "warriorsofthenight",
+      "imageCount": 203
+    },
+    {
+      "setCode": "kofxiii",
+      "imageCount": 202
+    },
+    {
+      "setCode": "neomax",
+      "imageCount": 202
+    },
+    {
+      "setCode": "battleforpower",
+      "imageCount": 201
+    },
+    {
+      "setCode": "megaman",
+      "imageCount": 201
+    },
+    {
+      "setCode": "aot02",
+      "imageCount": 200
+    },
+    {
+      "setCode": "cuttingedge",
+      "imageCount": 200
+    },
+    {
+      "setCode": "darkpath",
+      "imageCount": 200
+    },
+    {
+      "setCode": "darkstalkers",
+      "imageCount": 200
+    },
+    {
+      "setCode": "darkstalkerstin",
+      "imageCount": 200
+    },
+    {
+      "setCode": "deadlyground",
+      "imageCount": 200
+    },
+    {
+      "setCode": "domination",
+      "imageCount": 200
+    },
+    {
+      "setCode": "fightfor",
+      "imageCount": 200
+    },
+    {
+      "setCode": "flamesoffame",
+      "imageCount": 200
+    },
+    {
+      "setCode": "flashofblades",
+      "imageCount": 200
+    },
+    {
+      "setCode": "fng",
+      "imageCount": 200
+    },
+    {
+      "setCode": "highercalibur",
+      "imageCount": 200
+    },
+    {
+      "setCode": "indines",
+      "imageCount": 200
+    },
+    {
+      "setCode": "kingoffighters",
+      "imageCount": 200
+    },
+    {
+      "setCode": "legacypromo",
+      "imageCount": 200
+    },
+    {
+      "setCode": "mhademo",
+      "imageCount": 200
+    },
+    {
+      "setCode": "mortalkombat",
+      "imageCount": 200
+    },
+    {
+      "setCode": "realmofmidnight",
+      "imageCount": 200
+    },
+    {
+      "setCode": "redhorizon",
+      "imageCount": 200
+    },
+    {
+      "setCode": "ryuvsakuma",
+      "imageCount": 200
+    },
+    {
+      "setCode": "snk",
+      "imageCount": 200
+    },
+    {
+      "setCode": "soularena",
+      "imageCount": 200
+    },
+    {
+      "setCode": "soulcalibur3",
+      "imageCount": 200
+    },
+    {
+      "setCode": "streetfighter",
+      "imageCount": 200
+    },
+    {
+      "setCode": "tov",
+      "imageCount": 200
+    },
+    {
+      "setCode": "warriorsdream",
+      "imageCount": 200
+    },
+    {
+      "setCode": "yyh",
+      "imageCount": 200
+    },
+    {
+      "setCode": "yyhdt",
+      "imageCount": 200
+    },
+    {
+      "setCode": "mha07",
+      "imageCount": 197
+    },
+    {
+      "setCode": "aot03",
+      "imageCount": 189
+    },
+    {
+      "setCode": "sf5",
+      "imageCount": 189
+    },
+    {
+      "setCode": "bloodomen",
+      "imageCount": 163
+    },
+    {
+      "setCode": "bebop",
+      "imageCount": 146
+    },
+    {
+      "setCode": "sctos",
+      "imageCount": 144
+    },
+    {
+      "setCode": "shadowar",
+      "imageCount": 144
+    },
+    {
+      "setCode": "tmnt01",
+      "imageCount": 142
+    },
+    {
+      "setCode": "taleofswords",
+      "imageCount": 126
+    },
+    {
+      "setCode": "worldwarriors",
+      "imageCount": 126
+    },
+    {
+      "setCode": "4pointpromo",
+      "imageCount": 117
+    },
+    {
+      "setCode": "libra",
+      "imageCount": 110
+    },
+    {
+      "setCode": "soulcalibur6",
+      "imageCount": 110
+    },
+    {
+      "setCode": "scqos",
+      "imageCount": 99
+    },
+    {
+      "setCode": "tekken6",
+      "imageCount": 99
+    },
+    {
+      "setCode": "extremerivals",
+      "imageCount": 90
+    },
+    {
+      "setCode": "7thcross",
+      "imageCount": 89
+    },
+    {
+      "setCode": "nextlevel",
+      "imageCount": 89
+    },
+    {
+      "setCode": "sfvdarkstarlkers2018",
+      "imageCount": 85
+    },
+    {
+      "setCode": "stk0x",
+      "imageCount": 85
+    },
+    {
+      "setCode": "dlc2020",
+      "imageCount": 74
+    },
+    {
+      "setCode": "5pointpromo",
+      "imageCount": 67
+    },
+    {
+      "setCode": "rh4p",
+      "imageCount": 50
+    },
+    {
+      "setCode": "6pointpromo",
+      "imageCount": 48
+    },
+    {
+      "setCode": "penny",
+      "imageCount": 45
+    },
+    {
+      "setCode": "siegfriedvssophitia",
+      "imageCount": 44
+    },
+    {
+      "setCode": "sf60x",
+      "imageCount": 42
+    },
+    {
+      "setCode": "tk801",
+      "imageCount": 42
+    },
+    {
+      "setCode": "promo2020",
+      "imageCount": 31
+    },
+    {
+      "setCode": "rhid01",
+      "imageCount": 28
+    },
+    {
+      "setCode": "cha03gmm",
+      "imageCount": 22
+    },
+    {
+      "setCode": "cha03krm",
+      "imageCount": 22
+    },
+    {
+      "setCode": "cb02",
+      "imageCount": 21
+    },
+    {
+      "setCode": "crmn",
+      "imageCount": 21
+    },
+    {
+      "setCode": "crvm",
+      "imageCount": 21
+    },
+    {
+      "setCode": "ts01",
+      "imageCount": 21
+    },
+    {
+      "setCode": "mha08",
+      "imageCount": 20
+    },
+    {
+      "setCode": "sl01",
+      "imageCount": 20
+    },
+    {
+      "setCode": "championpromos4",
+      "imageCount": 16
+    },
+    {
+      "setCode": "warhammer",
+      "imageCount": 16
+    },
+    {
+      "setCode": "championpromos5",
+      "imageCount": 12
+    },
+    {
+      "setCode": "championpromos3",
+      "imageCount": 10
+    },
+    {
+      "setCode": "promo2025",
+      "imageCount": 8
+    },
+    {
+      "setCode": "ptcpromos",
+      "imageCount": 6
+    },
+    {
+      "setCode": "championpromos2",
+      "imageCount": 5
+    },
+    {
+      "setCode": "promo2024",
+      "imageCount": 5
+    },
+    {
+      "setCode": "grimmpromo",
+      "imageCount": 4
+    },
+    {
+      "setCode": "promo2022",
+      "imageCount": 2
+    },
+    {
+      "setCode": "sfvdarkstalkers",
+      "imageCount": 2
+    },
+    {
+      "setCode": "2013champions",
+      "imageCount": 1
+    },
+    {
+      "setCode": "promo2023",
+      "imageCount": 1
+    },
+    {
+      "setCode": "unmarkedpromo",
+      "imageCount": 1
+    }
+  ],
+  "cleanList": [
+    "aot01",
+    "platinum",
+    "mha04",
+    "capcomleaguekit",
+    "mha01",
+    "mha02",
+    "mha03",
+    "mha05",
+    "cr02",
+    "mha06",
+    "riseofmasters",
+    "rot",
+    "warriorsofthenight",
+    "kofxiii",
+    "neomax",
+    "battleforpower",
+    "megaman",
+    "aot02",
+    "cuttingedge",
+    "darkpath",
+    "darkstalkers",
+    "darkstalkerstin",
+    "deadlyground",
+    "domination",
+    "fightfor",
+    "flamesoffame",
+    "flashofblades",
+    "fng",
+    "highercalibur",
+    "indines",
+    "kingoffighters",
+    "legacypromo",
+    "mhademo",
+    "mortalkombat",
+    "realmofmidnight",
+    "redhorizon",
+    "ryuvsakuma",
+    "snk",
+    "soularena",
+    "soulcalibur3",
+    "streetfighter",
+    "tov",
+    "warriorsdream",
+    "yyh",
+    "yyhdt",
+    "mha07",
+    "aot03",
+    "sf5",
+    "bloodomen",
+    "bebop",
+    "sctos",
+    "shadowar",
+    "tmnt01",
+    "taleofswords",
+    "worldwarriors",
+    "4pointpromo",
+    "libra",
+    "soulcalibur6",
+    "scqos",
+    "tekken6",
+    "extremerivals",
+    "7thcross",
+    "nextlevel",
+    "sfvdarkstarlkers2018",
+    "stk0x",
+    "dlc2020",
+    "5pointpromo",
+    "rh4p",
+    "6pointpromo",
+    "penny",
+    "siegfriedvssophitia",
+    "sf60x",
+    "tk801",
+    "promo2020",
+    "rhid01",
+    "cha03gmm",
+    "cha03krm",
+    "cb02",
+    "crmn",
+    "crvm",
+    "ts01",
+    "mha08",
+    "sl01",
+    "championpromos4",
+    "warhammer",
+    "championpromos5",
+    "championpromos3",
+    "promo2025",
+    "ptcpromos",
+    "championpromos2",
+    "promo2024",
+    "grimmpromo",
+    "promo2022",
+    "sfvdarkstalkers",
+    "2013champions",
+    "promo2023",
+    "unmarkedpromo"
+  ],
+  "setsWithMostImages": [
+    {
+      "setCode": "aot01",
+      "imageCount": 316
+    },
+    {
+      "setCode": "platinum",
+      "imageCount": 247
+    },
+    {
+      "setCode": "mha04",
+      "imageCount": 242
+    },
+    {
+      "setCode": "capcomleaguekit",
+      "imageCount": 236
+    },
+    {
+      "setCode": "mha01",
+      "imageCount": 230
+    },
+    {
+      "setCode": "mha02",
+      "imageCount": 230
+    },
+    {
+      "setCode": "mha03",
+      "imageCount": 230
+    },
+    {
+      "setCode": "mha05",
+      "imageCount": 216
+    },
+    {
+      "setCode": "cr02",
+      "imageCount": 213
+    },
+    {
+      "setCode": "mha06",
+      "imageCount": 211
+    },
+    {
+      "setCode": "riseofmasters",
+      "imageCount": 206
+    },
+    {
+      "setCode": "rot",
+      "imageCount": 204
+    },
+    {
+      "setCode": "warriorsofthenight",
+      "imageCount": 203
+    },
+    {
+      "setCode": "kofxiii",
+      "imageCount": 202
+    },
+    {
+      "setCode": "neomax",
+      "imageCount": 202
+    },
+    {
+      "setCode": "battleforpower",
+      "imageCount": 201
+    },
+    {
+      "setCode": "megaman",
+      "imageCount": 201
+    },
+    {
+      "setCode": "aot02",
+      "imageCount": 200
+    },
+    {
+      "setCode": "cuttingedge",
+      "imageCount": 200
+    },
+    {
+      "setCode": "darkpath",
+      "imageCount": 200
+    }
+  ],
+  "setsWithLeastImages": [
+    {
+      "setCode": "championpromos2",
+      "imageCount": 5
+    },
+    {
+      "setCode": "promo2024",
+      "imageCount": 5
+    },
+    {
+      "setCode": "grimmpromo",
+      "imageCount": 4
+    },
+    {
+      "setCode": "promo2022",
+      "imageCount": 2
+    },
+    {
+      "setCode": "sfvdarkstalkers",
+      "imageCount": 2
+    },
+    {
+      "setCode": "2013champions",
+      "imageCount": 1
+    },
+    {
+      "setCode": "promo2023",
+      "imageCount": 1
+    },
+    {
+      "setCode": "unmarkedpromo",
+      "imageCount": 1
+    }
+  ],
+  "analysisDate": "2025-09-01T04:02:25.556Z"
+}

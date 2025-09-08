@@ -1,0 +1,48 @@
+{
+  "name": ": Sogetsu :_Deck_2025-09-05",
+  "character": [
+    {
+      "id": "667",
+      "name": ": Sogetsu :",
+      "type": "Character",
+      "text": "After you draw any number of cards outside of the Draw Step, add 1 Tide token to this card. | F Commit 2 foundations: Draw 1 card and add 1 card from your momentum to your hand. Only playable once per turn. | E Commit, or remove 1 Tide token from this card: Your opponent reveals their hand and then discards 1 non-attack revealed this way.",
+      "image_url": "final_images/flamesoffame/flamesoffame_82.jpg",
+      "set_name": "SNK: Flames of Fame",
+      "card_number": "82",
+      "symbols": "order, void, water",
+      "vitality": 30,
+      "hand_size": 5,
+      "damage": null,
+      "speed": null,
+      "attack_zone": "",
+      "block_modifier": null,
+      "block_zone": "",
+      "difficulty": 6,
+      "control": 6
+    }
+  ],
+  "foundations": [],
+  "attacks": [
+    {
+      "id": "10003",
+      "name": "\"Borrowed\" Goods",
+      "type": "Attack",
+      "text": "Combo Enhance: Your rival discards 1 card. | Enhance: Your rival discards 1 momentum. If they did, add the top card of your deck to your momentum.",
+      "image_url": "final_images/mha05/mha05_126.jpg",
+      "set_name": "Undaunted Raid",
+      "card_number": "126",
+      "symbols": "all, evil, void",
+      "vitality": null,
+      "hand_size": null,
+      "damage": null,
+      "speed": null,
+      "attack_zone": "",
+      "block_modifier": null,
+      "block_zone": "",
+      "difficulty": 4,
+      "control": 3
+    }
+  ],
+  "actions": [],
+  "assets": []
+}

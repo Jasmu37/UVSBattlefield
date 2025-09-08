@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UVS Arena</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">UVS Arena</h1>
+                <nav class="nav">
+                    <button class="nav-btn active" data-view="collection">Collection</button>
+                    <button class="nav-btn" data-view="deckbuilder">Deck Builder</button>
+                    <button class="nav-btn" data-view="play">Play</button>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Collection View -->
+            <div class="view active" id="collection-view">
+                <div class="search-section">
+                    <div class="search-bar">
+                        <input type="text" id="card-search" placeholder="Search cards...">
+                        <button class="search-btn">Search</button>
+                    </div>
+                    <div class="filters">
+                        <select id="type-filter">
+                            <option value="">All Types</option>
+                            <option value="Character">Character</option>
+                            <option value="Action">Action</option>
+                            <option value="Asset">Asset</option>
+                            <option value="Attack">Attack</option>
+                            <option value="Foundation">Foundation</option>
+                            <option value="Backup">Backup</option>
+                        </select>
+                        <select id="rarity-filter">
+                            <option value="">All Rarities</option>
+                            <option value="Common">Common</option>
+                            <option value="Uncommon">Uncommon</option>
+                            <option value="Rare">Rare</option>
+                            <option value="Ultra Rare">Ultra Rare</option>
+                            <option value="Promo">Promo</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="cards-grid" id="cards-container">
+                    <!-- Cards will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Deck Builder View -->
+            <div class="view" id="deckbuilder-view">
+                <div class="deckbuilder-content">
+                    <h2>Deck Builder</h2>
+                    <p>Coming soon! This will let you build and manage your decks.</p>
+                </div>
+            </div>
+
+            <!-- Play View -->
+            <div class="view" id="play-view">
+                <div class="play-content">
+                    <h2>Play Game</h2>
+                    <p>Coming soon! This will be where you battle other players.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 

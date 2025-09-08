@@ -1,0 +1,276 @@
+{
+  "summary": {
+    "totalFolders": 64,
+    "processedFolders": 64,
+    "newFolders": 21,
+    "mergedFolders": 41,
+    "skippedFolders": 2,
+    "totalFilesProcessed": 7372,
+    "totalFilesCopied": 4038,
+    "totalFilesSkipped": 3334,
+    "totalErrors": 0,
+    "successRate": "100.0%"
+  },
+  "newFolders": [
+    {
+      "folderName": "mha07",
+      "filesCopied": 197
+    },
+    {
+      "folderName": "nextlevel",
+      "filesCopied": 89
+    },
+    {
+      "folderName": "rh4p",
+      "filesCopied": 50
+    },
+    {
+      "folderName": "rhid01",
+      "filesCopied": 28
+    },
+    {
+      "folderName": "scqos",
+      "filesCopied": 99
+    },
+    {
+      "folderName": "sctos",
+      "filesCopied": 144
+    },
+    {
+      "folderName": "sf5",
+      "filesCopied": 189
+    },
+    {
+      "folderName": "sf60x",
+      "filesCopied": 42
+    },
+    {
+      "folderName": "sfvdarkstalkers",
+      "filesCopied": 2
+    },
+    {
+      "folderName": "sfvdarkstarlkers2018",
+      "filesCopied": 85
+    },
+    {
+      "folderName": "shadowar",
+      "filesCopied": 144
+    },
+    {
+      "folderName": "siegfriedvssophitia",
+      "filesCopied": 44
+    },
+    {
+      "folderName": "sl01",
+      "filesCopied": 21
+    },
+    {
+      "folderName": "soulcalibur6",
+      "filesCopied": 110
+    },
+    {
+      "folderName": "stk0x",
+      "filesCopied": 85
+    },
+    {
+      "folderName": "taleofswords",
+      "filesCopied": 126
+    },
+    {
+      "folderName": "tekken6",
+      "filesCopied": 99
+    },
+    {
+      "folderName": "tk801",
+      "filesCopied": 42
+    },
+    {
+      "folderName": "ts01",
+      "filesCopied": 21
+    },
+    {
+      "folderName": "unmarkedpromo",
+      "filesCopied": 1
+    },
+    {
+      "folderName": "worldwarriors",
+      "filesCopied": 126
+    }
+  ],
+  "mergedFolders": [
+    {
+      "folderName": "cr02",
+      "filesCopied": 172
+    },
+    {
+      "folderName": "cuttingedge",
+      "filesCopied": 124
+    },
+    {
+      "folderName": "darkpath",
+      "filesCopied": 114
+    },
+    {
+      "folderName": "darkstalkers",
+      "filesCopied": 96
+    },
+    {
+      "folderName": "darkstalkerstin",
+      "filesCopied": 67
+    },
+    {
+      "folderName": "deadlyground",
+      "filesCopied": 79
+    },
+    {
+      "folderName": "domination",
+      "filesCopied": 114
+    },
+    {
+      "folderName": "fightfor",
+      "filesCopied": 77
+    },
+    {
+      "folderName": "flamesoffame",
+      "filesCopied": 66
+    },
+    {
+      "folderName": "flashofblades",
+      "filesCopied": 76
+    },
+    {
+      "folderName": "fng",
+      "filesCopied": 75
+    },
+    {
+      "folderName": "highercalibur",
+      "filesCopied": 55
+    },
+    {
+      "folderName": "indines",
+      "filesCopied": 41
+    },
+    {
+      "folderName": "kingoffighters",
+      "filesCopied": 68
+    },
+    {
+      "folderName": "kofxiii",
+      "filesCopied": 60
+    },
+    {
+      "folderName": "legacypromo",
+      "filesCopied": 89
+    },
+    {
+      "folderName": "mha01",
+      "filesCopied": 80
+    },
+    {
+      "folderName": "mha02",
+      "filesCopied": 44
+    },
+    {
+      "folderName": "mha03",
+      "filesCopied": 62
+    },
+    {
+      "folderName": "mha04",
+      "filesCopied": 58
+    },
+    {
+      "folderName": "mha05",
+      "filesCopied": 85
+    },
+    {
+      "folderName": "mha06",
+      "filesCopied": 68
+    },
+    {
+      "folderName": "mhademo",
+      "filesCopied": 6
+    },
+    {
+      "folderName": "mortalkombat",
+      "filesCopied": 88
+    },
+    {
+      "folderName": "neomax",
+      "filesCopied": 55
+    },
+    {
+      "folderName": "penny",
+      "filesCopied": 21
+    },
+    {
+      "folderName": "platinum",
+      "filesCopied": 49
+    },
+    {
+      "folderName": "realmofmidnight",
+      "filesCopied": 33
+    },
+    {
+      "folderName": "redhorizon",
+      "filesCopied": 27
+    },
+    {
+      "folderName": "riseofmasters",
+      "filesCopied": 29
+    },
+    {
+      "folderName": "rot",
+      "filesCopied": 31
+    },
+    {
+      "folderName": "ryuvsakuma",
+      "filesCopied": 12
+    },
+    {
+      "folderName": "snk",
+      "filesCopied": 30
+    },
+    {
+      "folderName": "soularena",
+      "filesCopied": 35
+    },
+    {
+      "folderName": "soulcalibur3",
+      "filesCopied": 31
+    },
+    {
+      "folderName": "streetfighter",
+      "filesCopied": 33
+    },
+    {
+      "folderName": "tmnt01",
+      "filesCopied": 3
+    },
+    {
+      "folderName": "tov",
+      "filesCopied": 19
+    },
+    {
+      "folderName": "warriorsdream",
+      "filesCopied": 17
+    },
+    {
+      "folderName": "warriorsofthenight",
+      "filesCopied": 4
+    },
+    {
+      "folderName": "yyhdt",
+      "filesCopied": 1
+    }
+  ],
+  "skippedFolders": [
+    {
+      "folderName": "megaman",
+      "reason": "No unique files to copy"
+    },
+    {
+      "folderName": "yyh",
+      "reason": "No unique files to copy"
+    }
+  ]
+}
