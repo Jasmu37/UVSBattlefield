@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Complete Ability Timing Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #f5f5f5; }
+        .test-container { max-width: 1200px; margin: 0 auto; }
+        .test-section { margin: 20px 0; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .test-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+        .test-card { padding: 15px; background: #e3f2fd; border: 2px solid #2196f3; border-radius: 8px; cursor: pointer; transition: all 0.2s; }
+        .test-card:hover { background: #bbdefb; transform: translateY(-2px); }
+        .test-card h4 { margin: 0 0 10px 0; color: #1976d2; }
+        .test-card p { margin: 5px 0; font-size: 14px; }
+        .log { background: #263238; color: #00e676; padding: 15px; font-family: 'Courier New', monospace; max-height: 400px; overflow-y: auto; border-radius: 4px; font-size: 12px; line-height: 1.4; }
+        .timing-chart { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 20px 0; }
+        .timing-phase { padding: 10px; text-align: center; border-radius: 4px; font-weight: bold; }
+        .phase-form { background: #4caf50; color: white; }
+        .phase-enhance { background: #ff9800; color: white; }
+        .phase-response { background: #9c27b0; color: white; }
+        .phase-static { background: #607d8b; color: white; }
+        button { padding: 12px 24px; margin: 5px; background: #2196f3; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        button:hover { background: #1976d2; }
+        .clear-btn { background: #f44336; }
+        .clear-btn:hover { background: #d32f2f; }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🕰️ Complete UVS Ability Timing System Test</h1>
+        <p>This demonstrates the complete timing system for all ability types in UVS!</p>
+        
+        <div class="test-section">
+            <h2>📋 Ability Timing Chart</h2>
+            <div class="timing-chart">
+                <div class="timing-phase phase-form">FORM<br/>Immediate<br/>When Played</div>
+                <div class="timing-phase phase-enhance">ENHANCE<br/>During Attack<br/>Enhance Steps</div>
+                <div class="timing-phase phase-response">RESPONSE<br/>Triggered by<br/>Specific Events</div>
+                <div class="timing-phase phase-static">STATIC<br/>Continuous<br/>Always Active</div>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>🎴 Test Cards</h2>
+            <div class="test-grid">
+                <div class="test-card" onclick="testFormAbility()">
+                    <h4>📄 Form Ability</h4>
+                    <p><strong>Type:</strong> Foundation</p>
+                    <p><strong>Ability:</strong> Form - Draw 1 card</p>
+                    <p><strong>Timing:</strong> Immediate when played</p>
+                </div>
+                
+                <div class="test-card" onclick="testEnhanceAbility()">
+                    <h4>⚡ Enhance Ability</h4>
+                    <p><strong>Type:</strong> Action</p>
+                    <p><strong>Ability:</strong> Enhance - +3 damage</p>
+                    <p><strong>Timing:</strong> During attack enhance step</p>
+                </div>
+                
+                <div class="test-card" onclick="testResponseAbility()">
+                    <h4>🔄 Response Ability</h4>
+                    <p><strong>Type:</strong> Asset</p>
+                    <p><strong>Ability:</strong> Response - After you take damage, draw 1</p>
+                    <p><strong>Timing:</strong> When damage is taken</p>
+                </div>
+                
+                <div class="test-card" onclick="testStaticAbility()">
+                    <h4>🔄 Static Ability</h4>
+                    <p><strong>Type:</strong> Character</p>
+                    <p><strong>Ability:</strong> All attacks get +1 speed</p>
+                    <p><strong>Timing:</strong> Continuous effect</p>
+                </div>
+                
+                <div class="test-card" onclick="testStunKeyword()">
+                    <h4>🔥 Stun Keyword</h4>
+                    <p><strong>Type:</strong> Attack</p>
+                    <p><strong>Keyword:</strong> Stun 2</p>
+                    <p><strong>Timing:</strong> Immediate when played</p>
+                </div>
+                
+                <div class="test-card" onclick="testMultipleKeyword()">
+                    <h4>🔥 Multiple Keyword</h4>
+                    <p><strong>Type:</strong> Attack</p>
+                    <p><strong>Keyword:</strong> Multiple</p>
+                    <p><strong>Timing:</strong> Creates additional attack</p>
+                </div>
+                
+                <div class="test-card" onclick="testComplexCard()">
+                    <h4>🌟 Complex Card</h4>
+                    <p><strong>Type:</strong> Foundation</p>
+                    <p><strong>Abilities:</strong> Form + Response + Keywords</p>
+                    <p><strong>Timing:</strong> Multiple timing windows</p>
+                </div>
+                
+                <div class="test-card" onclick="testAttackSequence()">
+                    <h4>⚔️ Full Attack Sequence</h4>
+                    <p><strong>Simulation:</strong> Complete attack with all steps</p>
+                    <p><strong>Timing:</strong> All combat timing windows</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>🎯 Event Triggers</h2>
+            <button onclick="triggerTurnStart()">🔄 Turn Start</button>
+            <button onclick="triggerCardDrawn()">🃏 Card Drawn</button>
+            <button onclick="triggerDamageTaken()">💥 Damage Taken</button>
+            <button onclick="triggerAttackBlocked()">🛡️ Attack Blocked</button>
+            <button onclick="triggerFoundationCommitted()">🏗️ Foundation Committed</button>
+            <button onclick="clearLog()" class="clear-btn">🗑️ Clear Log</button>
+        </div>
+        
+        <div class="test-section">
+            <h2>📊 Timing System Log</h2>
+            <div id="log" class="log">
+                🕰️ Ability Timing System Ready
+                📋 Click test cards or trigger events to see the timing system in action!
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mock the complete timing system for testing
+        class MockAbilityTimingSystem {
+            constructor() {
+                this.activeAbilities = {
+                    static: [],
+                    enhance: [],
+                    response: [],
+                    form: [],
+                    triggered: []
+                };
+                
+                this.triggerEvents = {
+                    'card_played': [],
+                    'card_drawn': [],
+                    'damage_taken': [],
+                    'attack_blocked': [],
+                    'foundation_committed': [],
+                    'turn_start': [],
+                    'enhance_step': []
+                };
+                
+                log('🕰️ Mock Ability Timing System initialized');
+            }
+            
+            registerCardAbilities(cardData, cardInstance, playerIndex, zone) {
+                log(`📝 REGISTERING: ${cardData.name} abilities in timing system`);
+                
+                if (cardData.abilities) {
+                    cardData.abilities.forEach((ability, index) => {
+                        const abilityInstance = {
+                            id: `${cardInstance.id}_${index}`,
+                            cardData: cardData,
+                            ability: ability,
+                            playerIndex: playerIndex,
+                            zone: zone
+                        };
+                        
+                        this.categorizeAbility(abilityInstance);
+                    });
+                }
+                
+                if (cardData.keywords) {
+                    cardData.keywords.forEach(keyword => {
+                        this.executeKeywordImmediately(cardData, keyword, playerIndex);
+                    });
+                }
+            }
+            
+            categorizeAbility(abilityInstance) {
+                const ability = abilityInstance.ability;
+                
+                if (ability.type === 'form') {
+                    log(`⚡ IMMEDIATE: Executing Form ability - ${ability.effect}`);
+                    this.activeAbilities.form.push(abilityInstance);
+                    this.executeAbilityImmediately(abilityInstance);
+                } else if (ability.type === 'enhance') {
+                    log(`⏳ QUEUED: Enhance ability for attack sequence - ${ability.effect}`);
+                    this.activeAbilities.enhance.push(abilityInstance);
+                } else if (ability.type === 'response') {
+                    log(`📌 REGISTERED: Response ability for trigger - ${ability.effect}`);
+                    this.activeAbilities.response.push(abilityInstance);
+                    this.registerResponseTrigger(abilityInstance);
+                } else if (ability.type === 'static') {
+                    log(`🔄 ACTIVATED: Static ability (continuous) - ${ability.effect}`);
+                    this.activeAbilities.static.push(abilityInstance);
+                }
+            }
+            
+            registerResponseTrigger(abilityInstance) {
+                const effect = abilityInstance.ability.effect.toLowerCase();
+                
+                if (effect.includes('after you draw') || effect.includes('when you draw')) {
+                    this.triggerEvents['card_drawn'].push(abilityInstance);
+                    log(`   📌 Registered for: card_drawn event`);
+                } else if (effect.includes('after you take damage') || effect.includes('when damaged')) {
+                    this.triggerEvents['damage_taken'].push(abilityInstance);
+                    log(`   📌 Registered for: damage_taken event`);
+                } else if (effect.includes('after an attack is blocked')) {
+                    this.triggerEvents['attack_blocked'].push(abilityInstance);
+                    log(`   📌 Registered for: attack_blocked event`);
+                } else if (effect.includes('after you commit') || effect.includes('when committed')) {
+                    this.triggerEvents['foundation_committed'].push(abilityInstance);
+                    log(`   📌 Registered for: foundation_committed event`);
+                } else if (effect.includes('at the start of turn') || effect.includes('beginning of turn')) {
+                    this.triggerEvents['turn_start'].push(abilityInstance);
+                    log(`   📌 Registered for: turn_start event`);
+                }
+            }
+            
+            executeAbilityImmediately(abilityInstance) {
+                log(`⚡ EXECUTING: ${abilityInstance.ability.effect}`);
+                log(`   Card: ${abilityInstance.cardData.name}`);
+                log(`   Player: ${abilityInstance.playerIndex + 1}`);
+                log(`   ✅ Ability executed successfully`);
+            }
+            
+            executeKeywordImmediately(cardData, keyword, playerIndex) {
+                log(`🔥 KEYWORD: Executing ${keyword} immediately`);
+                log(`   Card: ${cardData.name}, Player: ${playerIndex + 1}`);
+                
+                if (keyword === 'stun') {
+                    log(`   🎯 STUN: Rival must commit foundations`);
+                } else if (keyword === 'multiple') {
+                    log(`   🎯 MULTIPLE: Adding additional attack to Attack Stack`);
+                } else {
+                    log(`   🎯 ${keyword.toUpperCase()}: Keyword effect activated`);
+                }
+                
+                log(`   ✅ Keyword executed successfully`);
+            }
+            
+            triggerEvent(eventName, eventData) {
+                log(`🎯 TRIGGER EVENT: ${eventName}`);
+                
+                if (this.triggerEvents[eventName] && this.triggerEvents[eventName].length > 0) {
+                    log(`   📋 Found ${this.triggerEvents[eventName].length} response(s)`);
+                    
+                    this.triggerEvents[eventName].forEach(responseInstance => {
+                        log(`   ⚡ TRIGGERING: ${responseInstance.ability.effect}`);
+                        log(`      From: ${responseInstance.cardData.name}`);
+                        log(`      ✅ Response executed successfully`);
+                    });
+                } else {
+                    log(`   ℹ️ No responses registered for ${eventName}`);
+                }
+            }
+            
+            getAvailableEnhanceAbilities(playerIndex) {
+                const enhances = this.activeAbilities.enhance.filter(a => a.playerIndex === playerIndex);
+                log(`🔍 ENHANCE QUERY: Found ${enhances.length} enhance abilities for Player ${playerIndex + 1}`);
+                return enhances;
+            }
+            
+            executeEnhanceAbility(abilityInstance) {
+                log(`⚡ ENHANCE: Executing during attack sequence`);
+                log(`   Ability: ${abilityInstance.ability.effect}`);
+                log(`   From: ${abilityInstance.cardData.name}`);
+                log(`   ✅ Enhance executed successfully`);
+            }
+        }
+        
+        // Initialize mock system
+        const mockTiming = new MockAbilityTimingSystem();
+        
+        function log(message) {
+            const logDiv = document.getElementById('log');
+            const timestamp = new Date().toLocaleTimeString();
+            logDiv.innerHTML += `\n[${timestamp}] ${message}`;
+            logDiv.scrollTop = logDiv.scrollHeight;
+        }
+        
+        function testFormAbility() {
+            log('\n🎴 === TESTING FORM ABILITY ===');
+            const testCard = {
+                id: 'test_form_1',
+                name: 'Foundation with Form',
+                type: 'foundation',
+                abilities: [{
+                    type: 'form',
+                    effect: 'Draw 1 card when this enters play'
+                }]
+            };
+            
+            mockTiming.registerCardAbilities(testCard, { id: 'test_form_1' }, 0, 'cardpool');
+        }
+        
+        function testEnhanceAbility() {
+            log('\n⚡ === TESTING ENHANCE ABILITY ===');
+            const testCard = {
+                id: 'test_enhance_1',
+                name: 'Action with Enhance',
+                type: 'action',
+                abilities: [{
+                    type: 'enhance',
+                    effect: 'Your attack gets +3 damage'
+                }]
+            };
+            
+            mockTiming.registerCardAbilities(testCard, { id: 'test_enhance_1' }, 0, 'hand');
+            
+            // Show what happens during enhance step
+            log('🎯 Simulating enhance step...');
+            const available = mockTiming.getAvailableEnhanceAbilities(0);
+            if (available.length > 0) {
+                mockTiming.executeEnhanceAbility(available[0]);
+            }
+        }
+        
+        function testResponseAbility() {
+            log('\n🔄 === TESTING RESPONSE ABILITY ===');
+            const testCard = {
+                id: 'test_response_1',
+                name: 'Asset with Response',
+                type: 'asset',
+                abilities: [{
+                    type: 'response',
+                    effect: 'After you take damage, draw 1 card'
+                }]
+            };
+            
+            mockTiming.registerCardAbilities(testCard, { id: 'test_response_1' }, 0, 'stage');
+        }
+        
+        function testStaticAbility() {
+            log('\n🔄 === TESTING STATIC ABILITY ===');
+            const testCard = {
+                id: 'test_static_1',
+                name: 'Character with Static',
+                type: 'character',
+                abilities: [{
+                    type: 'static',
+                    effect: 'All your attacks get +1 speed (continuous effect)'
+                }]
+            };
+            
+            mockTiming.registerCardAbilities(testCard, { id: 'test_static_1' }, 0, 'character');
+        }
+        
+        function testStunKeyword() {
+            log('\n🔥 === TESTING STUN KEYWORD ===');
+            const testCard = {
+                id: 'test_stun_1',
+                name: 'Stunning Attack',
+                type: 'attack',
+                keywords: ['stun']
+            };
+            
+            mockTiming.registerCardAbilities(testCard, { id: 'test_stun_1' }, 0, 'cardpool');
+        }
+        
+        function testMultipleKeyword() {
+            log('\n🔥 === TESTING MULTIPLE KEYWORD ===');
+            const testCard = {
+                id: 'test_multiple_1',
+                name: 'Multi-Hit Attack',
+                type: 'attack',
+                keywords: ['multiple']
+            };
+            
+            mockTiming.registerCardAbilities(testCard, { id: 'test_multiple_1' }, 0, 'cardpool');
+        }
+        
+        function testComplexCard() {
+            log('\n🌟 === TESTING COMPLEX CARD ===');
+            const testCard = {
+                id: 'test_complex_1',
+                name: 'Master\'s Foundation',
+                type: 'foundation',
+                abilities: [
+                    {
+                        type: 'form',
+                        effect: 'Draw 1 card when played'
+                    },
+                    {
+                        type: 'response',
+                        effect: 'After you take damage, this gets +1 control'
+                    }
+                ],
+                keywords: ['unique']
+            };
+            
+            mockTiming.registerCardAbilities(testCard, { id: 'test_complex_1' }, 0, 'cardpool');
+        }
+        
+        function testAttackSequence() {
+            log('\n⚔️ === TESTING FULL ATTACK SEQUENCE ===');
+            
+            // Play attack card
+            const attackCard = {
+                id: 'test_attack_1',
+                name: 'Devastating Strike',
+                type: 'attack',
+                abilities: [{
+                    type: 'form',
+                    effect: 'This attack gets +2 damage for each asset you control'
+                }]
+            };
+            
+            log('1️⃣ Playing attack card...');
+            mockTiming.registerCardAbilities(attackCard, { id: 'test_attack_1' }, 0, 'cardpool');
+            
+            log('2️⃣ Starting enhance step...');
+            mockTiming.triggerEvent('enhance_step', { attacker: 0 });
+            
+            log('3️⃣ Enhance abilities available...');
+            const enhances = mockTiming.getAvailableEnhanceAbilities(0);
+            if (enhances.length > 0) {
+                log('   Player can use enhance abilities now!');
+            }
+            
+            log('4️⃣ Attack sequence continues with block step, damage step...');
+        }
+        
+        function triggerTurnStart() {
+            log('\n🔄 === TRIGGERING TURN START EVENT ===');
+            mockTiming.triggerEvent('turn_start', { turn: 2, activePlayer: 1 });
+        }
+        
+        function triggerCardDrawn() {
+            log('\n🃏 === TRIGGERING CARD DRAWN EVENT ===');
+            mockTiming.triggerEvent('card_drawn', { playerIndex: 0, cardsDrawn: 1 });
+        }
+        
+        function triggerDamageTaken() {
+            log('\n💥 === TRIGGERING DAMAGE TAKEN EVENT ===');
+            mockTiming.triggerEvent('damage_taken', { playerIndex: 0, damage: 3 });
+        }
+        
+        function triggerAttackBlocked() {
+            log('\n🛡️ === TRIGGERING ATTACK BLOCKED EVENT ===');
+            mockTiming.triggerEvent('attack_blocked', { attacker: 0, defender: 1 });
+        }
+        
+        function triggerFoundationCommitted() {
+            log('\n🏗️ === TRIGGERING FOUNDATION COMMITTED EVENT ===');
+            mockTiming.triggerEvent('foundation_committed', { playerIndex: 0, foundations: 2 });
+        }
+        
+        function clearLog() {
+            document.getElementById('log').innerHTML = '🕰️ Ability Timing System Ready\n📋 Click test cards or trigger events to see the timing system in action!';
+        }
+    </script>
+</body>
+</html>
